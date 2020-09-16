@@ -16,6 +16,23 @@
 [[Halofantrine]]
 
 ## Present
+[[Overview]]
+
+[[Artemisinin and its derivatives]]
+
+[[Amodiaquine]]
+
+[[Piperaquine]]
+
+[[Lumefantrine]]
+
+[[Proguanil and atovaquone]]
+
+[[Pyrimethamine and sulfadoxine]]
+
+[[Pyronaridine]]
+
+[[Tafenoquine]]
 
 ## Future
 
