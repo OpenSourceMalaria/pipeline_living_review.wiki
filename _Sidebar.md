@@ -1,8 +1,6 @@
-## Abstract
-[[Abstract]]
+## [[Abstract]]
 
-## Background
-[[Background]]
+## [[Background]]
 
 ## Past
 [[Quinine]]
@@ -48,7 +46,7 @@
 
 ### Abbreviations
 
-### References
+### [[References]]
 
 ### Author Contributions
 
@@ -56,7 +54,7 @@
 
 ### Additional Files
 
-### Rights and persmissions
+### Rights and permissions
 
 ### Acknowledgements
 
