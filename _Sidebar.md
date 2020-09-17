@@ -46,13 +46,18 @@
 
 ## Conclusions
 
-### Additional Files
+### Abbreviations
+
+### References
 
 ### Author Contributions
 
-### Abbreviations
+### Author information 
+
+### Additional Files
+
+### Rights and persmissions
 
 ### Acknowledgements
 
 ### Competing Interests
-
