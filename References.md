@@ -117,7 +117,7 @@ Mil Med. 1998;163:635–9.
 ### 20. Loeb F. Activity of a new antimalarial agent, chloroquine (SN 7618).
 JAMA. 1946;130:1069–70.
 * [Article](https://doi.org/10.1001%2Fjama.1946.02870160015006)
-* [Google Scholar](Loeb F. Activity of a new antimalarial agent, chloroquine (SN 7618). JAMA. 1946;130:1069–70.)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Activity%20of%20a%20new%20antimalarial%20agent%2C%20chloroquine%20%28SN%207618%29&journal=JAMA.&volume=130&pages=1069-70&publication_year=1946&author=Loeb%2CF)
 
 ### 00.
 * [PubMed]()
