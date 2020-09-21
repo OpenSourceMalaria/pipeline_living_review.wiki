@@ -237,26 +237,28 @@ Science. 2014;347:431–5.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtVCiurw%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Population%20transcriptomics%20of%20human%20malaria%20parasites%20reveals%20the%20mechanism%20of%20artemisinin%20resistance&journal=Science.&volume=347&pages=431-5&publication_year=2014&author=Mok%2CS&author=Ashley%2CEA&author=Ferreira%2CPE&author=Zhu%2CL&author=Lin%2CZ&author=Yeo%2CT)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 38. Mbengue A, Bhattacharjee S, Pandharkar T, Liu H, Estiu G, Stahelin RV, et al. A molecular mechanism of artemisinin resistance in Plasmodium falciparum malaria.
+Nature. 2015;520:683–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25874676)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4417027)
+* [Article](https://doi.org/10.1038%2Fnature14412)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXnsVWqtL8%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20molecular%20mechanism%20of%20artemisinin%20resistance%20in%20Plasmodium%20falciparum%20malaria&journal=Nature.&volume=520&pages=683-7&publication_year=2015&author=Mbengue%2CA&author=Bhattacharjee%2CS&author=Pandharkar%2CT&author=Liu%2CH&author=Estiu%2CG&author=Stahelin%2CRV)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 39. Berliner RW, Earle DP, Taggart JV, Zubrod CG, Welch WJ, Conan NJ, et al. Studies on the chemotherapy of human malaria. VI. The physiological disposition, antimalarial activity, and toxicity of several derivatives of 4-aminoquinoline.
+J Clin Invest. 1948;27:98–107.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=18860187)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC438897)
+* [Article](https://doi.org/10.1172%2FJCI101980)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaG3MXjs1Oquw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Studies%20on%20the%20chemotheraphy%20of%20the%20human%20malarias.%20VI.%20The%20physiological%20disposition%2C%20antimalarial%20activity%2C%20and%20toxicity%20of%20several%20derivatives%20of%204-aminoquinoline&journal=J%20Clin%20Invest&volume=27&pages=98-107&publication_year=1948&author=Berliner%2CRW&author=Earle%2CDP&author=Taggart%2CJV&author=Zubrod%2CCG&author=Welch%2CWJ&author=Conan%2CNJ)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 40. Bompart F, Kiechel JR, Sebbag R, Pecoul B. Innovative public-private partnerships to maximize the delivery of anti-malarial medicines: lessons learned from the ASAQ Winthrop experience.
+Malar J. 2011;10:143.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21605364)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3117751)
+* [Article](https://doi.org/10.1186%2F1475-2875-10-143)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Innovative%20public-private%20partnerships%20to%20maximize%20the%20delivery%20of%20anti-malarial%20medicines%3A%20lessons%20learned%20from%20the%20ASAQ%20Winthrop%20experience&journal=Malar%20J.&volume=10&publication_year=2011&author=Bompart%2CF&author=Kiechel%2CJR&author=Sebbag%2CR&author=Pecoul%2CB)
 
 ### 00.
 * [PubMed]()
