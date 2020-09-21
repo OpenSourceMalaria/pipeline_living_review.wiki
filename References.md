@@ -119,6 +119,71 @@ JAMA. 1946;130:1069–70.
 * [Article](https://doi.org/10.1001%2Fjama.1946.02870160015006)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Activity%20of%20a%20new%20antimalarial%20agent%2C%20chloroquine%20%28SN%207618%29&journal=JAMA.&volume=130&pages=1069-70&publication_year=1946&author=Loeb%2CF)
 
+### 21. Mushtaque M. Reemergence of chloroquine (CQ) analogues as multi-targeting antimalarial agents: a review.
+Eur J Med Chem. 2015;90:280–95.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25461328)
+* [Article](https://doi.org/10.1016%2Fj.ejmech.2014.11.022)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2cXhvFOisrvP)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Reemergence%20of%20chloroquine%20%28CQ%29%20analogs%20as%20multi-targeting%20antimalarial%20agents%3A%20a%20review&journal=Eur%20J%20Med%20Chem.&volume=90&pages=280-95&publication_year=2015&author=Mushtaque%2CM)
+
+### 22. Trenholme C, Williams R, Desjardins R, Frischer H, Carson P, Rieckmann K, et al. Mefloquine (WR 142,490) in the treatment of human malaria.
+Science. 1975;190:792–4.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=1105787)
+* [Article](https://doi.org/10.1126%2Fscience.1105787)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaE28%252FotVOruw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Mefloquine%20%28WR%20142%2C490%29%20in%20the%20treatment%20of%20human%20malaria&journal=Science.&volume=190&pages=792-4&publication_year=1975&author=Trenholme%2CC&author=Williams%2CR&author=Desjardins%2CR&author=Frischer%2CH&author=Carson%2CP&author=Rieckmann%2CK)
+
+### 23. Brasseur P, Druilhe P, Kouamouo J, Brandicourt O, Danis M, Moyou SR. High level of sensitivity to chloroquine of 72 Plasmodium falciparum isolates from southern Cameroon in January 1985.
+Am J Trop Med Hyg. 1986;35:711–6.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=3524286)
+* [Article](https://doi.org/10.4269%2Fajtmh.1986.35.711)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaL28XltFWrtbc%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=High%20level%20of%20sensitivity%20to%20chloroquine%20of%2072%20Plasmodium%20falciparum%20isolates%20from%20southern%20Cameroon%20in%20January%201985&journal=Am%20J%20Trop%20Med%20Hyg.&volume=35&pages=711-6&publication_year=1986&author=Brasseur%2CP&author=Druilhe%2CP&author=Kouamouo%2CJ&author=Brandicourt%2CO&author=Danis%2CM&author=Moyou%2CSR)
+
+### 24. Foley M, Tilley L. Quinoline antimalarials: mechanisms of action and resistance.
+Int J Parasitol. 1997;27:231–40.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=9088993)
+* [Article](https://doi.org/10.1016%2FS0020-7519%2896%2900152-X)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaK2sXisVaitr0%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Quinoline%20antimalarials%3A%20mechanisms%20of%20action%20and%20resistance&journal=Int%20J%20Parasitol.&volume=27&pages=231-40&publication_year=1997&author=Foley%2CM&author=Tilley%2CL)
+
+### 25. Nevin RL, Croft AM. Psychiatric effects of malaria and anti-malarial drugs: historical and modern perspectives.
+Malar J. 2016;15:332.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27335053)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4918116)
+* [Article](https://doi.org/10.1186%2Fs12936-016-1391-6)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Psychiatric%20effects%20of%20malaria%20and%20anti-malarial%20drugs%3A%20historical%20and%20modern%20perspectives&journal=Malar%20J.&volume=15&publication_year=2016&author=Nevin%2CRL&author=Croft%2CAM)
+
+### 26. Cosgriff TM, Desjardins RE, Pamplin CL, Canfield CJ, Doberstyn EB, Boudreau EF. Evaluation of the antimalarial activity of the phenanthrenemethanol halofantrine (WR 171,669)*.
+Am J Trop Med Hyg. 1982;31:1075–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=6756175)
+* [Article](https://doi.org/10.4269%2Fajtmh.1982.31.1075)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaL3s%252Fnt1arsg%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Evaluation%20of%20the%20antimalarial%20activity%20of%20the%20phenanthrenemethanol%20halofantrine%20%28WR%20171%2C669%29%2A&journal=Am%20J%20Trop%20Med%20Hyg.&volume=31&pages=1075-9&publication_year=1982&author=Cosgriff%2CTM&author=Desjardins%2CRE&author=Pamplin%2CCL&author=Canfield%2CCJ&author=Doberstyn%2CEB&author=Boudreau%2CEF)
+
+### 27. Croft AM. A lesson learnt: the rise and fall of Lariam and Halfan.
+J R Soc Med. 2007;100:170–4.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=17404338)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1847738)
+* [Article](https://doi.org/10.1177%2F014107680710011411)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20lesson%20learnt%3A%20the%20rise%20and%20fall%20of%20Lariam%20and%20Halfan&journal=J%20R%20Soc%20Med.&volume=100&pages=170-4&publication_year=2007&author=Croft%2CAM)
+
+### 28. Qinghaosu Antimalaria Coordinating Research Group. Antimalarial studies on Qinghaosu.
+Chin Med J (Engl ). 1979;92:811–6.
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antimalarial%20studies%20on%20Qinghaosu&journal=Chin%20Med%20J%20%28Engl%20%29.&volume=92&pages=811-816&publication_year=1979)
+
+### 29. The Nobel Prize in Physiology or Medicine 2015.
+https://www.nobelprize.org/nobel_prizes/medicine/laureates/2015/.
+Accessed 24 Mar 2018.
+
+### 30. Eastman RT, Fidock DA. Artemisinin-based combination therapies: a vital tool in efforts to eliminate malaria.
+Nat Rev Microbiol. 2009;7:864–74.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19881520)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901398)
+* [Article](https://doi.org/10.1038%2Fnrmicro2239)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXhtlCjtr%252FJ)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Artemisinin-based%20combination%20therapies%3A%20a%20vital%20tool%20in%20efforts%20to%20eliminate%20malaria&journal=Nat%20Rev%20Microbiol.&volume=7&pages=864-74&publication_year=2009&author=Eastman%2CRT&author=Fidock%2CDA)
+
 ### 00.
 * [PubMed]()
 * [PubMed Central]()
