@@ -184,9 +184,132 @@ Nat Rev Microbiol. 2009;7:864–74.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXhtlCjtr%252FJ)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Artemisinin-based%20combination%20therapies%3A%20a%20vital%20tool%20in%20efforts%20to%20eliminate%20malaria&journal=Nat%20Rev%20Microbiol.&volume=7&pages=864-74&publication_year=2009&author=Eastman%2CRT&author=Fidock%2CDA)
 
+### 31. Noedl H, Se Y, Schaecher K, Smith BL, Socheat D, Fukuda MM. Evidence of artemisinin-resistant malaria in western Cambodia.
+N Engl J Med. 2008;359:2619–20.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19064625)
+* [Article](https://doi.org/10.1056%2FNEJMc0805011)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1cXhsV2ms7rM)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Evidence%20of%20artemisinin-resistant%20aalaria%20in%20western%20Cambodia&journal=N%20Engl%20J%20Med.&volume=359&pages=2619-20&publication_year=2008&author=Noedl%2CH&author=Se%2CY&author=Schaecher%2CK&author=Smith%2CBL&author=Socheat%2CD&author=Fukuda%2CMM)
+
+### 32. Amato R, Pearson RD, Almagro-Garcia J, Amaratunga C, Lim P, Suon S, et al. Origins of the current outbreak of multidrug-resistant malaria in southeast Asia: a retrospective genetic study.
+Lancet Infect Dis. 2018;18:337–45.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=29398391)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5835763)
+* [Article](https://doi.org/10.1016%2FS1473-3099%2818%2930068-9)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Origins%20of%20the%20current%20outbreak%20of%20multidrug-resistant%20malaria%20in%20southeast%20Asia%3A%20a%20retrospective%20genetic%20study&journal=Lancet%20Infect%20Dis.&volume=18&pages=337-45&publication_year=2018&author=Amato%2CR&author=Pearson%2CRD&author=Almagro-Garcia%2CJ&author=Amaratunga%2CC&author=Lim%2CP&author=Suon%2CS)
+
+### 33. O’Neill PM, Barton VE, Ward SA. The molecular mechanism of action of artemisinin—the debate continues.
+Molecules. 2010;15:1705–21.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20336009)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC6257357)
+* [Article](https://doi.org/10.3390%2Fmolecules15031705)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXjs1ygurY%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20molecular%20mechanism%20of%20action%20of%20artemisinin%E2%80%94the%20debate%20continues&journal=Molecules.&volume=15&pages=1705-21&publication_year=2010&author=O%E2%80%99Neill%2CPM&author=Barton%2CVE&author=Ward%2CSA)
+
+### 34. Wang J, Zhang CJ, Chia WN, Loh CCY, Li Z, Lee YM, et al. Haem-activated promiscuous targeting of artemisinin in Plasmodium falciparum.
+Nat Commun. 2015;6:10111.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26694030)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703832)
+* [Article](https://doi.org/10.1038%2Fncomms10111)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXitVynsLjO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Haem-activated%20promiscuous%20targeting%20of%20artemisinin%20in%20Plasmodium%20falciparum&journal=Nat%20Commun.&volume=6&publication_year=2015&author=Wang%2CJ&author=Zhang%2CCJ&author=Chia%2CWN&author=Loh%2CCCY&author=Li%2CZ&author=Lee%2CYM)
+
+### 35. Tilley L, Straimer J, Gnädig NF, Ralph SA, Fidock DA. Artemisinin action and resistance in Plasmodium falciparum.
+Trends Parasitol. 2016;32:682–96.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27289273)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007624)
+* [Article](https://doi.org/10.1016%2Fj.pt.2016.05.010)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28Xoslamt78%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Artemisinin%20action%20and%20resistance%20in%20Plasmodium%20falciparum&journal=Trends%20Parasitol.&volume=32&pages=682-96&publication_year=2016&author=Tilley%2CL&author=Straimer%2CJ&author=Gn%C3%A4dig%2CNF&author=Ralph%2CSA&author=Fidock%2CDA)
+
+### 36. Shandilya A, Chacko S, Jayaram B, Ghosh I. A plausible mechanism for the antimalarial activity of artemisinin: a computational approach.
+Sci Rep. 2013;3:2513.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23985481)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3756341)
+* [Article](https://doi.org/10.1038%2Fsrep02513)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20plausible%20mechanism%20for%20the%20antimalarial%20activity%20of%20artemisinin%3A%20a%20computational%20approach&journal=Sci%20Rep.&volume=3&publication_year=2013&author=Shandilya%2CA&author=Chacko%2CS&author=Jayaram%2CB&author=Ghosh%2CI)
+
+### 37. Mok S, Ashley EA, Ferreira PE, Zhu L, Lin Z, Yeo T, et al. Population transcriptomics of human malaria parasites reveals the mechanism of artemisinin resistance.
+Science. 2014;347:431–5.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25502316)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642863)
+* [Article](https://doi.org/10.1126%2Fscience.1260403)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtVCiurw%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Population%20transcriptomics%20of%20human%20malaria%20parasites%20reveals%20the%20mechanism%20of%20artemisinin%20resistance&journal=Science.&volume=347&pages=431-5&publication_year=2014&author=Mok%2CS&author=Ashley%2CEA&author=Ferreira%2CPE&author=Zhu%2CL&author=Lin%2CZ&author=Yeo%2CT)
+
 ### 00.
 * [PubMed]()
 * [PubMed Central]()
 * [Article]()
 * [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
 * [Google Scholar]()
