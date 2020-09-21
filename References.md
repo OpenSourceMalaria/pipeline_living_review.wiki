@@ -260,58 +260,72 @@ Malar J. 2011;10:143.
 * [Article](https://doi.org/10.1186%2F1475-2875-10-143)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Innovative%20public-private%20partnerships%20to%20maximize%20the%20delivery%20of%20anti-malarial%20medicines%3A%20lessons%20learned%20from%20the%20ASAQ%20Winthrop%20experience&journal=Malar%20J.&volume=10&publication_year=2011&author=Bompart%2CF&author=Kiechel%2CJR&author=Sebbag%2CR&author=Pecoul%2CB)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 41. Combrinck JM, Mabotha TE, Ncokazi KK, Ambele MA, Taylor D, Smith PJ, et al. Insights into the role of heme in the mechanism of action of antimalarials.
+ACS Chem Biol. 2012;8:133–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23043646)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3548943)
+* [Article](https://doi.org/10.1021%2Fcb300454t)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38XhsVKrsLjK)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Insights%20into%20the%20role%20of%20heme%20in%20the%20mechanism%20of%20action%20of%20antimalarials&journal=ACS%20Chem%20Biol.&volume=8&pages=133-7&publication_year=2012&author=Combrinck%2CJM&author=Mabotha%2CTE&author=Ncokazi%2CKK&author=Ambele%2CMA&author=Taylor%2CD&author=Smith%2CPJ)
+
+### 42. Chen L, Qu FY, Zhou YC. Field observations on the antimalarial piperaquine.
+Chin Med J (Engl ). 1982;95:281–6.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=6813038)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaL3s%252Fis1Cquw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Field%20observations%20on%20the%20antimalarial%20piperaquine&journal=Chin%20Med%20J%20%28Engl%20%29.&volume=95&pages=281-6&publication_year=1982&author=Chen%2CL&author=Qu%2CFY&author=Zhou%2CYC)
+
+### 43. Vennerstrom JL, Ellis WY, Ager AL, Andersen SL, Gerena L, Milhous WK. Bisquinolines. 1. N,N-Bis(7-chloroquinolin-4-yl)alkanediamines with potential against chloroquine-resistant malaria.
+J Med Chem. 1992;35:2129–34.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=1597862)
+* [Article](https://doi.org/10.1021%2Fjm00089a025)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaK38XisFGnt7w%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Bisquinolines.%201.%20N%2CN-Bis%287-chloroquinolin-4-yl%29alkanediamines%20with%20potential%20against%20chloroquine-resistant%20malaria&journal=J%20Med%20Chem.&volume=35&pages=2129-34&publication_year=1992&author=Vennerstrom%2CJL&author=Ellis%2CWY&author=Ager%2CAL&author=Andersen%2CSL&author=Gerena%2CL&author=Milhous%2CWK)
+
+### 44. Cui L, Zhuan Su X. Discovery, mechanisms of action and combination therapy of artemisinin.
+Expert Rev Anti Infect Ther. 2009;7:999–1013.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19803708)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2778258)
+* [Article](https://doi.org/10.1586%2Feri.09.68)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXht1Wru7fM)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Discovery%2C%20mechanisms%20of%20action%20and%20combination%20therapy%20of%20artemisinin&journal=Expert%20Rev%20Anti%20Infect%20Ther.&volume=7&pages=999-1013&publication_year=2009&author=Cui%2CL&author=zhuan%20Su%2CX)
+
+### 45. Curd FHS, Davey DG, Rose FL. Studies on synthetic antimalarial drugs.
+Ann Trop Med Parasitol. 1945;39:208–16.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21013252)
+* [Article](https://doi.org/10.1080%2F00034983.1945.11685237)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaH28Xit1KisQ%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Studies%20on%20synthetic%20antimalarial%20drugs&journal=Ann%20Trop%20Med%20Parasitol.&volume=39&pages=208-16&publication_year=1945&author=Curd%2CFHS&author=Davey%2CDG&author=Rose%2CFL)
+
+### 46. Hudson AT, Randall AW. Naphthoquinone derivatives. US5053432A; 1991.
+
+### 47. Fry M, Pudney M. Site of action of the antimalarial hydroxynaphthoquinone, 2-[trans-4-(4’-chlorophenyl)cyclohexyl]-3-hydroxy-1,4-naphthoquinone (566C80).
+Biochem Pharmacol. 1992;43:1545–53.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=1314606)
+* [Article](https://doi.org/10.1016%2F0006-2952%2892%2990213-3)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaK38XisVOqtrs%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Site%20of%20action%20of%20the%20antimalarial%20hydroxynaphthoquinone%2C%202-%5Btrans-4-%284%E2%80%99-chlorophenyl%29cyclohexyl%5D-3-hydroxy-1%2C4-naphthoquinone%20%28566C80%29&journal=Biochem%20Pharmacol.&volume=43&pages=1545-53&publication_year=1992&author=Fry%2CM&author=Pudney%2CM)
+
+### 48. Srivastava IK, Vaidya AB. A mechanism for the synergistic antimalarial action of atovaquone and proguanil.
+Antimicrob Agents Chemother. 1999;43:1334–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=10348748)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC89274)
+* [Article](https://doi.org/10.1128%2FAAC.43.6.1334)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaK1MXjs12ns7w%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20mechanism%20for%20the%20synergistic%20antimalarial%20action%20of%20atovaquone%20and%20proguanil&journal=Antimicrob%20Agents%20Chemother.&volume=43&pages=1334-9&publication_year=1999&author=Srivastava%2CIK&author=Vaidya%2CAB)
+
+### 49. Russell PB, Hitchings GH. 2,4-Diaminopyrimidines as antimalarials. III. 5-Aryl derivatives.
+J Am Chem Soc. 1951;73:3763–70.
+* [Article](https://doi.org/10.1021%2Fja01152a060)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaG38XhtFGitw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=2%2C4-Diaminopyrimidines%20as%20antimalarials.%20III.%205-Aryl%20derivatives&journal=J%20Am%20Chem%20Soc.&volume=73&pages=3763-70&publication_year=1951&author=Russell%2CPB&author=Hitchings%2CGH)
+
+### 50. The Nobel Prize in Physiology or Medicine 1988.
+https://www.nobelprize.org/nobel_prizes/medicine/laureates/2015/. 
+Accessed 19 June 2018.
 
 ### 00.
 * [PubMed]()
 * [PubMed Central]()
 * [Article]()
 * [CAS]()
-* [Google Scholar]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
-
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
 * [Google Scholar]()
