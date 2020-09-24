@@ -133,7 +133,7 @@ Science. 1975;190:792–4.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaE28%252FotVOruw%253D%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Mefloquine%20%28WR%20142%2C490%29%20in%20the%20treatment%20of%20human%20malaria&journal=Science.&volume=190&pages=792-4&publication_year=1975&author=Trenholme%2CC&author=Williams%2CR&author=Desjardins%2CR&author=Frischer%2CH&author=Carson%2CP&author=Rieckmann%2CK)
 
-### 23. Brasseur P, Druilhe P, Kouamouo J, Brandicourt O, Danis M, Moyou SR. High level of sensitivity to chloroquine of 72 Plasmodium falciparum isolates from southern Cameroon in January 1985.
+### 23. Brasseur P, Druilhe P, Kouamouo J, Brandicourt O, Danis M, Moyou SR. High level of sensitivity to chloroquine of 72 _Plasmodium falciparum_ isolates from southern Cameroon in January 1985.
 Am J Trop Med Hyg. 1986;35:711–6.
 * [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=3524286)
 * [Article](https://doi.org/10.4269%2Fajtmh.1986.35.711)
@@ -322,6 +322,70 @@ J Am Chem Soc. 1951;73:3763–70.
 ### 50. The Nobel Prize in Physiology or Medicine 1988.
 https://www.nobelprize.org/nobel_prizes/medicine/laureates/2015/. 
 Accessed 19 June 2018.
+
+### 51. Laing AB. Treatment of acute falciparum malaria with sulphorthodimethoxine (fansil).
+Br Med J. 1965;1:905–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=14257406)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2165621)
+* [Article](https://doi.org/10.1136%2Fbmj.1.5439.905)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaF2M%252FmtF2hsw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Treatment%20of%20acute%20falciparum%20malaria%20with%20sulphorthodimethoxine%20%28fansil%29&journal=Br%20Med%20J.&volume=1&pages=905-7&publication_year=1965&author=Laing%2CAB)
+
+### 52. Lumb V, Das MK, Singh N, Dev V, Khan W, Sharma YD. Multiple origins of _Plasmodium falciparum_ dihydropteroate synthetase mutant alleles associated with sulfadoxine resistance in India.
+Antimicrob Agents Chemother. 2011;55:2813–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21422213)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101454)
+* [Article](https://doi.org/10.1128%2FAAC.01151-10)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXnt1Kiurk%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Multiple%20origins%20of%20Plasmodium%20falciparum%20dihydropteroate%20synthetase%20mutant%20alleles%20associated%20with%20sulfadoxine%20resistance%20in%20India&journal=Antimicrob%20Agents%20Chemother.&volume=55&pages=2813-7&publication_year=2011&author=Lumb%2CV&author=Das%2CMK&author=Singh%2CN&author=Dev%2CV&author=Khan%2CW&author=Sharma%2CYD)
+
+### 53. Zheng XY, Xia Y, Gao FH, Chen C. Synthesis of 7351, a new antimalarial drug. Yao Xue Xue Bao.
+1979;14:736–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=554435)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaL3cXltlagu7k%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%20of%207351%2C%20a%20new%20antimalarial%20drug&journal=Yao%20Xue%20Xue%20Bao.&volume=14&pages=736-7&publication_year=1979&author=Zheng%2CXY&author=Xia%2CY&author=Gao%2CFH&author=Chen%2CC)
+
+### 54. Chang C, Lin-Hua T, Jantanavivat C. Studies on a new antimalarial compound: pyronaridine.
+Trans R Soc Trop Med Hyg. 1992;86:7–10.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=1566313)
+* [Article](https://doi.org/10.1016%2F0035-9203%2892%2990414-8)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADyaK383ivFOquw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Studies%20on%20a%20new%20antimalarial%20compound%3A%20pyronaridine&journal=Trans%20R%20Soc%20Trop%20Med%20Hyg.&volume=86&pages=7-10&publication_year=1992&author=Chang%2CC&author=Lin-Hua%2CT&author=Jantanavivat%2CC)
+
+### 55. Croft SL, Duparc S, Arbe-Barnes SJ, Craft J, Shin CS, Fleckenstein L, et al. Review of pyronaridine anti-malarial properties and product characteristics.
+Malar J. 2012;11:270.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22877082)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483207)
+* [Article](https://doi.org/10.1186%2F1475-2875-11-270)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Review%20of%20pyronaridine%20anti-malarial%20properties%20and%20product%20characteristics&journal=Malar%20J.&volume=11&publication_year=2012&author=Croft%2CSL&author=Duparc%2CS&author=Arbe-Barnes%2CSJ&author=Craft%2CJ&author=Shin%2CCS&author=Fleckenstein%2CL)
+
+### 56. US FDA approves _Krintafel_ (tafenoquine) for the radical cure of _P. vivax_ malaria 2018.
+https://www.mmv.org/newsroom/press-releases/us-fda-approves-krintafel-tafenoquine-radical-cure-p-vivax-malaria.
+Accessed 25 Sept 2018.
+
+### 57. Ebstie YA, Abay SM, Tadesse WT, Ejigu DA. Tafenoquine and its potential in the treatment and relapse prevention of Plasmodium vivax malaria: the evidence to date.
+Drug Des Devel Ther. 2016;10:2387–99.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27528800)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970641)
+* [Article](https://doi.org/10.2147%2FDDDT.S61443)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXmslSiur4%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Tafenoquine%20and%20its%20potential%20in%20the%20treatment%20and%20relapse%20prevention%20of%20Plasmodium%20vivax%20malaria%3A%20the%20evidence%20to%20date&journal=Drug%20Des%20Devel%20Ther.&volume=10&pages=2387-99&publication_year=2016&author=Ebstie%2CYA&author=Abay%2CSM&author=Tadesse%2CWT&author=Ejigu%2CDA)
+
+### 58. MMV-Supported Projects.
+https://www.mmv.org/research-development/mmv-supported-projects.
+Accessed 14 Jun 2018.
+
+### 59. Wells TNC, Gutteridge WE. Neglected diseases and drug discovery.
+Palmer MJ, Wells TNC, editors.
+RSC; 2012.
+
+### 60. Burrows JN, Duparc S, Gutteridge WE, van Huijsduijnen RH, Kaszubska W, Macintyre F, et al. New developments in anti-malarial target candidate and product profiles.
+Malar J. 2017;16:26.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28086874)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5237200)
+* [Article](https://doi.org/10.1186%2Fs12936-016-1675-x)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXjsFCqu7g%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=New%20developments%20in%20anti-malarial%20target%20candidate%20and%20product%20profiles&journal=Malar%20J.&volume=16&publication_year=2017&author=Burrows%2CJN&author=Duparc%2CS&author=Gutteridge%2CWE&author=Huijsduijnen%2CRH&author=Kaszubska%2CW&author=Macintyre%2CF)
 
 <!--
 ### 00.
