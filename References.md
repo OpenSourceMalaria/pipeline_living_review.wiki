@@ -526,6 +526,73 @@ Malar J. 2013;12:187.
 * [Article](https://doi.org/10.1186%2F1475-2875-12-187)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Designing%20the%20next%20generation%20of%20medicines%20for%20malaria%20control%20and%20eradication&journal=Malar%20J.&volume=12&publication_year=2013&author=Burrows%2CJN&author=Huijsduijnen%2CRH&author=M%C3%B6hrle%2CJJ&author=Oeuvray%2CC&author=Wells%2CTN)
 
+### 81. Hameed PS, Solapure S, Patil V, Henrich PP, Magistrado PA, Bharath S, et al. Triaminopyrimidine is a fast-killing and long-acting antimalarial clinical candidate.
+Nat Commun. 2015;6:6715.
+* [Article](https://doi.org/10.1038%2Fncomms7715)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtF2ksrfK)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Triaminopyrimidine%20is%20a%20fast-killing%20and%20long-acting%20antimalarial%20clinical%20candidate&journal=Nat%20Commun&volume=6&publication_year=2015&author=Hameed%2CPS&author=Solapure%2CS&author=Patil%2CV&author=Henrich%2CPP&author=Magistrado%2CPA&author=Bharath%2CS)
+
+### 82. MMV and Zydus join forces to develop new antimalarial 2017.
+https://www.mmv.org/newsroom/press-releases/mmv-and-zydus-join-forces-develop-new-antimalarial.
+Accessed 17 June 2018.
+
+### 83. Manach CL, Nchinda AT, Paquet T, Cabrera DG, Younis Y, Han Z, et al. Identification of a potential antimalarial drug candidate from a series of 2-aminopyrazines by optimization of aqueous solubility and potency across the parasite life cycle.
+J Med Chem. 2016;59:9890–905.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27748596)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.6b01265)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28Xhs1ylurzK)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Identification%20of%20a%20potential%20antimalarial%20drug%20candidate%20from%20a%20series%20of%202-aminopyrazines%20by%20optimization%20of%20aqueous%20solubility%20and%20potency%20across%20the%20parasite%20life%20cycle&journal=J%20Med%20Chem.&volume=59&pages=9890-905&publication_year=2016&author=Manach%2CCL&author=Nchinda%2CAT&author=Paquet%2CT&author=Cabrera%2CDG&author=Younis%2CY&author=Han%2CZ)
+
+### 84. Younis Y, Douelle F, Feng TS, Cabrera DG, Manach CL, Nchinda AT, et al. 3,5-Diaryl-2-aminopyridines as a novel class of orally active antimalarials demonstrating single-dose cure in mice and clinical candidate potential.
+J Med Chem. 2012;55:3479–87.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22390538)
+* [Article](https://doi.org/10.1021%2Fjm3001373)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38Xjt1SqtL4%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=3%2C5-Diaryl-2-aminopyridines%20as%20a%20novel%20class%20of%20orally%20active%20antimalarials%20demonstrating%20single%20dose%20cure%20in%20mice%20and%20clinical%20candidate%20potential&journal=J%20Med%20Chem.&volume=55&pages=3479-87&publication_year=2012&author=Younis%2CY&author=Douelle%2CF&author=Feng%2CTS&author=Cabrera%2CDG&author=Manach%2CCL&author=Nchinda%2CAT)
+
+### 85. Cabrera DG, Douelle F, Younis Y, Feng TS, Manach CL, Nchinda AT, et al. Structure-activity relationship studies of orally active antimalarial 3,5-substituted 2-aminopyridines.
+J Med Chem. 2012;55:11022–30.
+* [Article](https://doi.org/10.1021%2Fjm301476b)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38XhslCgsLnO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Structure-activity%20relationship%20studies%20of%20orally%20active%20antimalarial%203%2C5-substituted%202-aminopyridines&journal=J%20Med%20Chem.&volume=55&pages=11022-30&publication_year=2012&author=Cabrera%2CDG&author=Douelle%2CF&author=Younis%2CY&author=Feng%2CTS&author=Manach%2CCL&author=Nchinda%2CAT)
+
+### 86. Younis Y, Douelle F, Cabrera DG, Manach CL, Nchinda AT, Paquet T, et al. Structure-activity-relationship studies around the 2-amino group and pyridine core of antimalarial 3,5-diarylaminopyridines lead to a novel series of pyrazine analogues with oral in vivo activity.
+J Med Chem. 2013;56:8860–71.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24099149)
+* [Article](https://doi.org/10.1021%2Fjm401278d)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3sXhsFygurbF)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Structure-activity-relationship%20studies%20around%20the%202-amino%20group%20and%20pyridine%20core%20of%20antimalarial%203%2C5-diarylaminopyridines%20lead%20to%20a%20novel%20series%20of%20pyrazine%20analogues%20with%20oral%20in%20vivo%20activity&journal=J%20Med%20Chem.&volume=56&pages=8860-71&publication_year=2013&author=Younis%2CY&author=Douelle%2CF&author=Cabrera%2CDG&author=Manach%2CCL&author=Nchinda%2CAT&author=Paquet%2CT)
+
+### 87. McNamara CW, Lee MCS, Lim CS, Lim SH, Roland J, Nagle A, et al. Targeting plasmodium PI(4)K to eliminate malaria.
+Nature. 2013;504:248–53.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24284631)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3940870)
+* [Article](https://doi.org/10.1038%2Fnature12782)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3sXhvFaqsLzP)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Targeting%20plasmodium%20PI%284%29K%20to%20eliminate%20malaria&journal=Nature.&volume=504&pages=248-53&publication_year=2013&author=McNamara%2CCW&author=Lee%2CMCS&author=Lim%2CCS&author=Lim%2CSH&author=Roland%2CJ&author=Nagle%2CA)
+
+### 88. Zhang YK, Plattner JJ, Freund YR, Easom EE, Zhou Y, Gut J, et al. Synthesis and structure-activity relationships of novel benzoxaboroles as a new class of antimalarial agents.
+Bioorg Med Chem Lett. 2011;21:644–51.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21195617)
+* [Article](https://doi.org/10.1016%2Fj.bmcl.2010.12.034)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXktVKrtQ%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%20and%20structure-activity%20relationships%20of%20novel%20benzoxaboroles%20as%20a%20new%20class%20of%20antimalarial%20agents&journal=Bioorg%20Med%20Chem%20Lett.&volume=21&pages=644-51&publication_year=2011&author=Zhang%2CYK&author=Plattner%2CJJ&author=Freund%2CYR&author=Easom%2CEE&author=Zhou%2CY&author=Gut%2CJ)
+
+### 89. Zhang YK, Plattner JJ, Easom EE, Jacobs RT, Guo D, Freund YR, et al. Benzoxaborole antimalarial agents. Part 5. Lead optimization of novel amide pyrazinyloxy benzoxaboroles and identification of a preclinical candidate.
+J Med Chem. 2017;60:5889–908.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28635296)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.7b00621)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXhtVeku7bO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Benzoxaborole%20antimalarial%20agents.%20Part%205.%20Lead%20optimization%20of%20novel%20amide%20pyrazinyloxy%20benzoxaboroles%20and%20identification%20of%20a%20preclinical%20candidate&journal=J%20Med%20Chem.&volume=60&pages=5889-908&publication_year=2017&author=Zhang%2CYK&author=Plattner%2CJJ&author=Easom%2CEE&author=Jacobs%2CRT&author=Guo%2CD&author=Freund%2CYR)
+
+### 90. Zhang YK, Plattner JJ, Easom EE, Jacobs RT, Guo D, Sanders V, et al. Benzoxaborole antimalarial agents. Part 4. Discovery of potent 6-(2-(alkoxycarbonyl)pyrazinyl-5-oxy)-1,3-dihydro-1-hydroxy-2,1-benzoxaboroles.
+J Med Chem. 2015;58:5344–54.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26067904)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4500456)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.5b00678)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtVans7jK)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Benzoxaborole%20antimalarial%20agents.%20Part%204.%20Discovery%20of%20potent%206-%282-%28alkoxycarbonyl%29pyrazinyl-5-oxy%29-1%2C3-dihydro-1-hydroxy-2%2C1-benzoxaboroles.&journal=J%20Med%20Chem.&volume=58&pages=5344-54&publication_year=2015&author=Zhang%2CYK&author=Plattner%2CJJ&author=Easom%2CEE&author=Jacobs%2CRT&author=Guo%2CD&author=Sanders%2CV)
+
 <!--
 ### 00.
 * [PubMed]()
