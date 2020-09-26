@@ -387,6 +387,140 @@ Malar J. 2017;16:26.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXjsFCqu7g%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=New%20developments%20in%20anti-malarial%20target%20candidate%20and%20product%20profiles&journal=Malar%20J.&volume=16&publication_year=2017&author=Burrows%2CJN&author=Duparc%2CS&author=Gutteridge%2CWE&author=Huijsduijnen%2CRH&author=Kaszubska%2CW&author=Macintyre%2CF)
 
+### 61. McChesney JD, Nanayakkara DNP, Bartlett M, Ager AL. Preparation of 8-(aminoalkylamino)quinolines as parasiticides.
+WO 9736590 A1; 1997.
+
+### 62. Tekwani BL, Walker LA. 8-Aminoquinolines: future role as antiprotozoal drugs.
+Curr Opin Infect Dis. 2006;19:623–31.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=17075340)
+* [Article](https://doi.org/10.1097%2FQCO.0b013e328010b848)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD28XhtFCjsb3E)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=8-Aminoquinolines%3A%20future%20role%20as%20antiprotozoal%20drugs&journal=Curr%20Opin%20Infect%20Dis.&volume=19&pages=623-31&publication_year=2006&author=Tekwani%2CBL&author=Walker%2CLA)
+
+### 63. Nanayakkara NPD, Ager AL, Bartlett MS, Yardley V, Croft SL, Khan IA, et al. Antiparasitic activities and toxicities of individual enantiomers of the 8-aminoquinoline 8-[(4-amino-1-methylbutyl)amino]-6-methoxy-4-methyl-5-[3,4-dichlorophenoxy]quinoline succinate.
+Antimicrob Agents Chemother. 2008;52:2130–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=18378716)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2415774)
+* [Article](https://doi.org/10.1128%2FAAC.00645-07)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1cXmvVaitrw%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antiparasitic%20activities%20and%20toxicities%20of%20individual%20enantiomers%20of%20the%208-aminoquinoline%208-%5B%284-amino-1-methylbutyl%29amino%5D-6-methoxy-4-methyl-5-%5B3%2C4-dichlorophenoxy%5Dquinoline%20succinate&journal=Antimicrob%20Agents%20Chemother.&volume=52&pages=2130-7&publication_year=2008&author=Nanayakkara%2CNPD&author=Ager%2CAL&author=Bartlett%2CMS&author=Yardley%2CV&author=Croft%2CSL&author=Khan%2CIA)
+
+### 64. Marcassin SR, Sousa JC, Reichard GA, Caridha D, Zeng Q, Roncal N, et al. Tafenoquine and NPC-1161B require CYP 2D metabolism for anti-malarial activity: implications for the 8-aminoquinoline class of anti-malarial compounds.
+Malar J. 2014;13:2.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24386891)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3893421)
+* [Article](https://doi.org/10.1186%2F1475-2875-13-2)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2cXhs1ynsrvP)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Tafenoquine%20and%20NPC-1161B%20require%20CYP%202D%20metabolism%20for%20anti-malarial%20activity%3A%20implications%20for%20the%208-aminoquinoline%20class%20of%20anti-malarial%20compounds&journal=Malar%20J.&volume=13&publication_year=2014&author=Marcsisin%2CSR&author=Sousa%2CJC&author=Reichard%2CGA&author=Caridha%2CD&author=Zeng%2CQ&author=Roncal%2CN)
+
+### 65. Powles MA, Allocco J, Yeung L, Nare B, Liberator P, Schmatz D. MK-4815, a potential new oral agent for the treatment of malaria.
+Antimicrob Agents Chemother. 2012;56:2414–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22314528)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3346645)
+* [Article](https://doi.org/10.1128%2FAAC.05326-11)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38XmsVKrsrg%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=MK-4815%2C%20a%20potential%20new%20oral%20agent%20for%20treatment%20of%20malaria&journal=Antimicrob%20Agents%20Chemother.&volume=56&pages=2414-9&publication_year=2012&author=Powles%2CMA&author=Allocco%2CJ&author=Yeung%2CL&author=Nare%2CB&author=Liberator%2CP&author=Schmatz%2CD)
+
+### 66. Singh C, Puri SK. Substituted 1,2,4-trioxanes as antimalarial agents and a process of producing the substituted 1,2,4-trioxanes.
+US6316493 B1; 2001.
+
+### 67. Shafiq N, Rajagopalan S, Kushwaha HN, Mittal N, Chandurkar N, Bhalla A, et al. Single ascending dose safety and pharmacokinetics of CDRI-97/78: the first-in-human study of a novel antimalarial drug.
+Malar Res Treat. 2014;2014:372521.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24800100)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3985299)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ASTN%3A280%3ADC%252BC2cnpvV2htw%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Single%20ascending%20dose%20safety%20and%20pharmacokinetics%20of%20CDRI-97%2F78%3A%20first-in-human%20study%20of%20a%20novel%20antimalarial%20drug&journal=Malar%20Res%20Treat.&volume=2014&publication_year=2014&author=Shafiq%2CN&author=Rajagopalan%2CS&author=Kushwaha%2CHN&author=Mittal%2CN&author=Chandurkar%2CN&author=Bhalla%2CA)
+
+### 68. O’Neill PM, Shone AE, Stanford D, Nixon G, Asadollahy E, Park BK, et al. Synthesis, antimalarial activity, and preclinical pharmacology of a novel series of 4’-fluoro and 4’-chloro analogues of amodiaquine. Identification of a suitable “back-up” compound for N-tert-butyl isoquine.
+J Med Chem. 2009;52:1828–44.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19284751)
+* [Article](https://doi.org/10.1021%2Fjm8012757)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXjtFKitLo%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%2C%20antimalarial%20activity%2C%20and%20preclinical%20pharmacology%20of%20a%20novel%20series%20of%204%E2%80%99-fluoro%20and%204%E2%80%99-chloro%20analogues%20of%20amodiaquine.%20Identification%20of%20a%20suitable%20%E2%80%9Cback-up%E2%80%9D%20compound%20for%20N-tert-butyl%20isoquine.&journal=J%20Med%20Chem.&volume=52&pages=1828-44&publication_year=2009&author=O%E2%80%99Neill%2CPM&author=Shone%2CAE&author=Stanford%2CD&author=Nixon%2CG&author=Asadollahy%2CE&author=Park%2CBK)
+
+### 69. Bora S, Chetia D, Prakash A. Synthesis and antimalarial activity evaluation of some isoquine analogues.
+Med Chem Res. 2010;20:1632–7.
+* [Article](https://doi.org/10.1007%2Fs00044-010-9460-9)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXht1Kqu7%252FE)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%20and%20antimalarial%20activity%20evaluation%20of%20some%20isoquine%20analogues&journal=Med%20Chem%20Res.&volume=20&pages=1632-7&publication_year=2010&author=Bora%2CS&author=Chetia%2CD&author=Prakash%2CA)
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
+### 00.
+* [PubMed]()
+* [PubMed Central]()
+* [Article]()
+* [CAS]()
+* [Google Scholar]()
+
 <!--
 ### 00.
 * [PubMed]()
