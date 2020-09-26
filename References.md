@@ -444,82 +444,87 @@ Med Chem Res. 2010;20:1632–7.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXht1Kqu7%252FE)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%20and%20antimalarial%20activity%20evaluation%20of%20some%20isoquine%20analogues&journal=Med%20Chem%20Res.&volume=20&pages=1632-7&publication_year=2010&author=Bora%2CS&author=Chetia%2CD&author=Prakash%2CA)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 70. O’Neill PM, Park BK, Shone AE, Maggs JL, Roberts P, Stocks PA, et al. Candidate selection and preclinical evaluation of N-tert-butyl isoquine (GSK369796), an affordable and effective 4-aminoquinoline antimalarial for the 21st century.
+J Med Chem. 2009;52:1408–15.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19222165)
+* [Article](https://doi.org/10.1021%2Fjm8012618)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXhvFShsbo%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Candidate%20selection%20and%20preclinical%20evaluation%20of%20N-tert-butyl%20isoquine%20%28GSK369796%29%2C%20an%20affordable%20and%20effective%204-aminoquinoline%20antimalarial%20for%20the%2021st%20century&journal=J%20Med%20Chem.&volume=52&pages=1408-15&publication_year=2009&author=O%E2%80%99Neill%2CPM&author=Park%2CBK&author=Shone%2CAE&author=Maggs%2CJL&author=Roberts%2CP&author=Stocks%2CPA)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 71. Haynes RK, Fugmann B, Stetter J, Rieckmann K, Heilmann HD, Chan HW, et al. Artemisone—a highly active antimalarial drug of the artemisinin class.
+Angew Chem Int Ed. 2006;45:2082–8.
+* [Article](https://doi.org/10.1002%2Fanie.200503071)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD28Xjt1Ogs7s%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Artemisone%E2%80%94a%20highly%20active%20antimalarial%20drug%20of%20the%20artemisinin%20class&journal=Angew%20Chem%20Int%20Ed.&volume=45&pages=2082-8&publication_year=2006&author=Haynes%2CRK&author=Fugmann%2CB&author=Stetter%2CJ&author=Rieckmann%2CK&author=Heilmann%2CHD&author=Chan%2CHW)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 72. Nicolas O, Margout D, Taudon N, Wein S, Calas M, Vial HJ, et al. Pharmacological properties of a new antimalarial bisthiazolium salt, T3, and a corresponding prodrug, TE3.
+Antimicrob Agents Chemother. 2005;49:3631–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16127032)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1195427)
+* [Article](https://doi.org/10.1128%2FAAC.49.9.3631-3639.2005)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2MXpvFKlt7Y%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pharmacological%20properties%20of%20a%20new%20antimalarial%20bisthiazolium%20salt%2C%20T3%2C%20and%20a%20corresponding%20prodrug%2C%20TE3&journal=Antimicrob%20Agents%20Chemother.&volume=49&pages=3631-9&publication_year=2005&author=Nicolas%2CO&author=Margout%2CD&author=Taudon%2CN&author=Wein%2CS&author=Calas%2CM&author=Vial%2CHJ)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 73. Drake NL, Creech HJ, Garman JA, Haywood ST, Peck RM, van Hook JO, et al. Synthetic antimalarials. The preparation of certain 4-aminoquinolines<sup>1</sup>.
+J Am Chem Soc. 1946;68:1208–13.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20990952)
+* [Article](https://doi.org/10.1021%2Fja01211a021)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaH28XivFejtA%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthetic%20antimalarials.%20The%20preparation%20of%20certain%204-aminoquinolines%20%24%24%5E%7B1%7D%24%24%201%20.&journal=J%20Am%20Chem%20Soc.&volume=68&pages=1208-13&publication_year=1946&author=Drake%2CNL&author=Creech%2CHJ&author=Garman%2CJA&author=Haywood%2CST&author=Peck%2CRM&author=Hook%2CJO)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 74. Ramanathan-Girish S, Catz P, Creek MR, Wu B, Thomas D, Krogstad DJ, et al. Pharmacokinetics of the antimalarial drug, AQ-13, in rats and cynomolgus macaques.
+Int J Toxicol. 2004;23:179–89.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=15204721)
+* [Article](https://doi.org/10.1080%2F10915810490471352)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2cXkslWqtLg%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pharmacokinetics%20of%20the%20antimalarial%20drug%2C%20AQ-13%2C%20in%20rats%20and%20cynomolgus%20macaques&journal=Int%20J%20Toxicol.&volume=23&pages=179-89&publication_year=2004&author=Ramanathan-Girish%2CS&author=Catz%2CP&author=Creek%2CMR&author=Wu%2CB&author=Thomas%2CD&author=Krogstad%2CDJ)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 75. Sáenz FE, Mutka T, Udenze K, Oduola AMJ, Kyle DE. Novel 4-aminoquinoline analogs highly active against the blood and sexual stages of Plasmodium in vivo and in vitro.
+Antimicrob Agents Chemother. 2012;56:4685–92.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22710117)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3421852)
+* [Article](https://doi.org/10.1128%2FAAC.01061-12)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38Xht12mtrnO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Novel%204-aminoquinoline%20analogs%20highly%20active%20against%20the%20blood%20and%20sexual%20stages%20of%20Plasmodium%20in%20vivo%20and%20in%20vitro&journal=Antimicrob%20Agents%20Chemother.&volume=56&pages=4685-92&publication_year=2012&author=S%C3%A1enz%2CFE&author=Mutka%2CT&author=Udenze%2CK&author=Oduola%2CAMJ&author=Kyle%2CDE)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 76. Mzayek F, Deng H, Mather FJ, Wasilevich EC, Liu H, Hadi CM, et al. Randomized dose-ranging controlled trial of AQ-13, a candidate antimalarial, and chloroquine in healthy volunteers.
+PLoS Clin Trials. 2007;2:e6.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=17213921)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1764434)
+* [Article](https://doi.org/10.1371%2Fjournal.pctr.0020006)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2sXhtFagsbo%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Randomized%20dose-ranging%20controlled%20trial%20of%20AQ-13%2C%20a%20candidate%20antimalarial%2C%20and%20chloroquine%20in%20healthy%20volunteers&journal=PLoS%20Clin%20Trials.&volume=2&publication_year=2007&author=Mzayek%2CF&author=Deng%2CH&author=Mather%2CFJ&author=Wasilevich%2CEC&author=Liu%2CH&author=Hadi%2CCM)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 77. Koita OA, Sangaré L, Miller HD, Sissako A, Coulibaly M, Thompson TA, et al. AQ-13, an investigational antimalarial, versus artemether plus lumefantrine for the treatment of uncomplicated Plasmodium falciparum malaria: a randomised, phase 2, non-inferiority clinical trial.
+Lancet Infect Dis. 2017;17:1266–75.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28916443)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5700806)
+* [Article](https://doi.org/10.1016%2FS1473-3099%2817%2930365-1)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXhsFSmtL%252FL)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=AQ-13%2C%20an%20investigational%20antimalarial%2C%20versus%20artemether%20plus%20lumefantrine%20for%20the%20treatment%20of%20uncomplicated%20Plasmodium%20falciparum%20malaria%3A%20a%20randomised%2C%20phase%202%2C%20non-inferiority%20clinical%20trial&journal=Lancet%20Infect%20Dis.&volume=17&pages=1266-75&publication_year=2017&author=Koita%2COA&author=Sangar%C3%A9%2CL&author=Miller%2CHD&author=Sissako%2CA&author=Coulibaly%2CM&author=Thompson%2CTA)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 78. Baragaña B, Hallyburton I, Lee MCS, Norcross NR, Grimaldi R, Otto TD, et al. A novel multiple-stage antimalarial agent that inhibits protein synthesis.
+Nature. 2015;522:315–20.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26085270)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4700930)
+* [Article](https://doi.org/10.1038%2Fnature14451)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtFeiurzE)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20novel%20multiple-stage%20antimalarial%20agent%20that%20inhibits%20protein%20synthesis&journal=Nature.&volume=522&pages=315-20&publication_year=2015&author=Baraga%C3%B1a%2CB&author=Hallyburton%2CI&author=Lee%2CMCS&author=Norcross%2CNR&author=Grimaldi%2CR&author=Otto%2CTD)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 79. Baragaña B, Norcross NR, Wilson C, Porzelle A, Hallyburton I, Grimaldi R, et al. Discovery of a quinoline-4-carboxamide derivative with a novel mechanism of action, multistage antimalarial activity, and potent in vivo efficacy.
+J Med Chem. 2016;59:9672–85.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27631715)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5108032)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.6b00723)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhsVyht7jF)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Discovery%20of%20a%20quinoline-4-carboxamide%20derivative%20with%20a%20novel%20mechanism%20of%20action%2C%20multistage%20antimalarial%20activity%2C%20and%20potent%20in%20vivo%20efficacy&journal=J%20Med%20Chem.&volume=59&pages=9672-85&publication_year=2016&author=Baraga%C3%B1a%2CB&author=Norcross%2CNR&author=Wilson%2CC&author=Porzelle%2CA&author=Hallyburton%2CI&author=Grimaldi%2CR)
 
-### 00.
-* [PubMed]()
-* [PubMed Central]()
-* [Article]()
-* [CAS]()
-* [Google Scholar]()
+### 80. Burrows JN, van Huijsduijnen RH, Möhrle JJ, Oeuvray C, Wells TN. Designing the next generation of medicines for malaria control and eradication.
+Malar J. 2013;12:187.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23742293)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3685552)
+* [Article](https://doi.org/10.1186%2F1475-2875-12-187)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Designing%20the%20next%20generation%20of%20medicines%20for%20malaria%20control%20and%20eradication&journal=Malar%20J.&volume=12&publication_year=2013&author=Burrows%2CJN&author=Huijsduijnen%2CRH&author=M%C3%B6hrle%2CJJ&author=Oeuvray%2CC&author=Wells%2CTN)
 
 <!--
 ### 00.
