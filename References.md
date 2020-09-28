@@ -593,6 +593,83 @@ J Med Chem. 2015;58:5344–54.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtVans7jK)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Benzoxaborole%20antimalarial%20agents.%20Part%204.%20Discovery%20of%20potent%206-%282-%28alkoxycarbonyl%29pyrazinyl-5-oxy%29-1%2C3-dihydro-1-hydroxy-2%2C1-benzoxaboroles.&journal=J%20Med%20Chem.&volume=58&pages=5344-54&publication_year=2015&author=Zhang%2CYK&author=Plattner%2CJJ&author=Easom%2CEE&author=Jacobs%2CRT&author=Guo%2CD&author=Sanders%2CV)
 
+### 91. Sonoiki E, Ng CL, Lee MCS, Guo D, Zhang YK, Zhou Y, et al. A potent antimalarial benzoxaborole targets a _Plasmodium falciparum_ cleavage and polyadenylation specificity factor homologue.
+Nat Commun. 2017;8:14574.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28262680)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343452)
+* [Article](https://doi.org/10.1038%2Fncomms14574)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20potent%20antimalarial%20benzoxaborole%20targets%20a%20Plasmodium%20falciparum%20cleavage%20and%20polyadenylation%20specificity%20factor%20homologue&journal=Nat%20Commun.&volume=8&publication_year=2017&author=Sonoiki%2CE&author=Ng%2CCL&author=Lee%2CMCS&author=Guo%2CD&author=Zhang%2CYK&author=Zhou%2CY)
+
+### 92. Pegoraro S, Duffey M, Otto TD, Wang Y, Rösemann R, Baumgartner R, et al. SC83288 is a clinical development candidate for the treatment of severe malaria.
+Nat Commun. 2017;8:14193.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28139658)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5290327)
+* [Article](https://doi.org/10.1038%2Fncomms14193)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXitVKisbk%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=SC83288%20is%20a%20clinical%20development%20candidate%20for%20the%20treatment%20of%20severe%20malaria&journal=Nat%20Commun.&volume=8&publication_year=2017&author=Pegoraro%2CS&author=Duffey%2CM&author=Otto%2CTD&author=Wang%2CY&author=R%C3%B6semann%2CR&author=Baumgartner%2CR)
+
+### 93. Leban J, Pegoraro S, Dormeyer M, Lanzer M, Aschenbrenner A, Kramer B. Sulfonyl-phenyl-ureido benzamidines.
+Bioorg Med Chem Lett. 2004;14:1979–82.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=15050641)
+* [Article](https://doi.org/10.1016%2Fj.bmcl.2004.01.083)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2cXislSqu7Y%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sulfonyl-phenyl-ureido%20benzamidines&journal=Bioorg%20Med%20Chem%20Lett.&volume=14&pages=1979-82&publication_year=2004&author=Leban%2CJ&author=Pegoraro%2CS&author=Dormeyer%2CM&author=Lanzer%2CM&author=Aschenbrenner%2CA&author=Kramer%2CB)
+
+### 94. Duffey M, Sanchez CP, Lanzer M. Profiling of the anti-malarial drug candidate SC83288 against artemisinins in _Plasmodium falciparum_.
+Malar J. 2018;17:121.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=29558913)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5861637)
+* [Article](https://doi.org/10.1186%2Fs12936-018-2279-4)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1MXjt1Ohu7g%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Profiling%20of%20the%20anti-malarial%20drug%20candidate%20SC83288%20against%20artemisinins%20in%20Plasmodium%20falciparum&journal=Malar%20J.&volume=17&publication_year=2018&author=Duffey%2CM&author=Sanchez%2CCP&author=Lanzer%2CM)
+
+### 95. Burgess SJ, Kelly JX, Shomloo S, Wittlin S, Brun R, Liebmann K, et al. Synthesis, structure-activity relationship, and mode-of-action studies of antimalarial reversed chloroquine compounds.
+J Med Chem. 2010;53:6477–89.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20684562)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2939913)
+* [Article](https://doi.org/10.1021%2Fjm1006484)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXpvVaqsb8%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthesis%2C%20structure-activity%20relationship%2C%20and%20mode-of-action%20studies%20of%20antimalarial%20reversed%20chloroquine%20compounds&journal=J%20Med%20Chem.&volume=53&pages=6477-89&publication_year=2010&author=Burgess%2CSJ&author=Kelly%2CJX&author=Shomloo%2CS&author=Wittlin%2CS&author=Brun%2CR&author=Liebmann%2CK)
+
+### 96. Burgess SJ, Selzer A, Kelly JX, Smilkstein MJ, Riscoe MK, Peyton DH. A chloroquine-like molecule designed to reverse resistance in _Plasmodium falciparum_.
+J Med Chem. 2006;49:5623–5.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16942036)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2215738)
+* [Article](https://doi.org/10.1021%2Fjm060399n)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD28XnvFOqs7k%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20chloroquine-like%20molecule%20designed%20to%20reverse%20resistance%20in%20Plasmodium%20falciparum&journal=J%20Med%20Chem.&volume=49&pages=5623-5&publication_year=2006&author=Burgess%2CSJ&author=Selzer%2CA&author=Kelly%2CJX&author=Smilkstein%2CMJ&author=Riscoe%2CMK&author=Peyton%2CDH)
+
+### 97. Wirjanata G, Sebayang BF, Chalfein F, Prayoga, Handayuni I, Noviyanti R, et al. Contrasting ex vivo efficacies of “reversed chloroquine” compounds in chloroquine-resistant _Plasmodium falciparum_ and _P. vivax_ isolates.
+Antimicrob Agents Chemother. 2015;59:5721–6.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26149984)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538531)
+* [Article](https://doi.org/10.1128%2FAAC.01048-15)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhtlyitrfO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Contrasting%20ex%20vivo%20efficacies%20of%20%E2%80%9Creversed%20chloroquine%E2%80%9D%20compounds%20in%20chloroquine-resistant%20Plasmodium%20falciparum%20and%20P.%20vivax%20isolates&journal=Antimicrob%20Agents%20Chemother&volume=59&pages=5721-5726&publication_year=2015&author=Wirjanata%2CG&author=Sebayang%2CBF&author=Chalfein%2CF&author=Prayoga%2C&author=Handayuni%2CI&author=Noviyanti%2CR)
+
+### 98. Yuthavong Y, Tarnchompoo B, Vilaivan T, Chitnumsub P, Kamchonwongpaisan S, Charman SA, et al. Malarial dihydrofolate reductase as a paradigm for drug development against a resistance-compromised target.
+Proc Natl Acad Sci USA. 2012;109:16823–8.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23035243)
+* [Article](https://doi.org/10.1073%2Fpnas.1204556109)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38Xhs1WksL7M)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Malarial%20dihydrofolate%20reductase%20as%20a%20paradigm%20for%20drug%20development%20against%20a%20resistance-compromised%20target&journal=Proc%20Natl%20Acad%20Sci%20USA.&volume=109&pages=16823-8&publication_year=2012&author=Yuthavong%2CY&author=Tarnchompoo%2CB&author=Vilaivan%2CT&author=Chitnumsub%2CP&author=Kamchonwongpaisan%2CS&author=Charman%2CSA)
+
+### 99. Guiguemde WA, Shelat AA, Bouck D, Duffy S, Crowther GJ, Davis PH, et al. Chemical genetics of _Plasmodium falciparum_.
+Nature. 2010;465:311–5.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20485428)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2874979)
+* [Article](https://doi.org/10.1038%2Fnature09099)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXmt1OjtL4%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Chemical%20genetics%20of%20Plasmodium%20falciparum&journal=Nature.&volume=465&pages=311-5&publication_year=2010&author=Guiguemde%2CWA&author=Shelat%2CAA&author=Bouck%2CD&author=Duffy%2CS&author=Crowther%2CGJ&author=Davis%2CPH)
+
+### 100. Floyd DM, Stein P, Wang Z, Liu J, Castro S, Clark JA, et al. Hit-to-lead studies for the antimalarial tetrahydroisoquinoline carboxanilides.
+J Med Chem. 2016;59:7950–62.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27505686)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573263)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.6b00752)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhtlWjsrzL)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Hit-to-lead%20studies%20for%20the%20antimalarial%20tetrahydroisoquinolone%20carboxanilides&journal=J%20Med%20Chem.&volume=59&pages=7950-62&publication_year=2016&author=Floyd%2CDM&author=Stein%2CP&author=Wang%2CZ&author=Liu%2CJ&author=Castro%2CS&author=Clark%2CJA)
+
 <!--
 ### 00.
 * [PubMed]()
