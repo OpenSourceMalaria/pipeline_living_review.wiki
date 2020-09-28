@@ -670,8 +670,87 @@ J Med Chem. 2016;59:7950–62.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhtlWjsrzL)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Hit-to-lead%20studies%20for%20the%20antimalarial%20tetrahydroisoquinolone%20carboxanilides&journal=J%20Med%20Chem.&volume=59&pages=7950-62&publication_year=2016&author=Floyd%2CDM&author=Stein%2CP&author=Wang%2CZ&author=Liu%2CJ&author=Castro%2CS&author=Clark%2CJA)
 
+### 101. Jiménez-Díaz MB, Ebert D, Salinas Y, Pradhan A, Lehane AM, Myrand-Lapierre ME, et al. (+)-SJ733, a clinical candidate for malaria that acts through ATP4 to induce rapid host-mediated clearance of Plasmodium.
+Proc Natl Acad Sci USA. 2014;111:E5455–62.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25453091)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC25453091)
+* [Article](https://doi.org/10.1073%2Fpnas.1414221111)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2cXitVSitb3I)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=%28%2B%29-SJ733%2C%20a%20clinical%20candidate%20for%20malaria%20that%20acts%20through%20ATP4%20to%20induce%20rapid%20host-mediated%20clearance%20of%20Plasmodium&journal=Proc%20Natl%20Acad%20Sci%20USA.&volume=111&pages=E5455-62&publication_year=2014&author=Jim%C3%A9nez-D%C3%ADaz%2CMB&author=Ebert%2CD&author=Salinas%2CY&author=Pradhan%2CA&author=Lehane%2CAM&author=Myrand-Lapierre%2CME)
+
+### 102. Spillman NJ, Kirk K. The malaria parasite cation ATPase PfATP4 and its role in the mechanism of action of a new arsenal of antimalarial drugs.
+Int J Parasitol Drugs Drug Resist. 2015;5:149–62.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26401486)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4559606)
+* [Article](https://doi.org/10.1016%2Fj.ijpddr.2015.07.001)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20malaria%20parasite%20cation%20ATPase%20PfATP4%20and%20its%20role%20in%20the%20mechanism%20of%20action%20of%20a%20new%20arsenal%20of%20antimalarial%20drugs&journal=Int%20J%20Parasitol%20Drugs%20Drug%20Resist.&volume=5&pages=149-62&publication_year=2015&author=Spillman%2CNJ&author=Kirk%2CK)
+
+### 103. Boss C, Aissaoui H, Amaral N, Bauer A, Bazire S, Binkert C, et al. Discovery and characterization of ACT-451840: an antimalarial drug with a novel mechanism of action.
+ChemMedChem. 2016;11:1995–2014.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27471138)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC27471138)
+* [Article](https://doi.org/10.1002%2Fcmdc.201600298)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28Xht1CrtLvI)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Discovery%20and%20characterization%20of%20ACT-451840%3A%20an%20antimalarial%20drug%20with%20a%20novel%20mechanism%20of%20action&journal=ChemMedChem.&volume=11&pages=1995-2014&publication_year=2016&author=Boss%2CC&author=Aissaoui%2CH&author=Amaral%2CN&author=Bauer%2CA&author=Bazire%2CS&author=Binkert%2CC)
+
+### 104. Bihan AL, de Kanter R, Angulo-Barturen I, Binkert C, Boss C, Brun R, et al. Characterization of novel antimalarial compound ACT-451840: preclinical assessment of activity and dose-efficacy modelling.
+PLoS Med. 2016;13:e1002138.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27701420)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5049785)
+* [Article](https://doi.org/10.1371%2Fjournal.pmed.1002138)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXptlCisbo%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Characterization%20of%20novel%20antimalarial%20compound%20ACT-451840%3A%20preclinical%20assessment%20of%20activity%20and%20dose-efficacy%20modeling&journal=PLoS%20Med.&volume=13&publication_year=2016&author=Bihan%2CAL&author=Kanter%2CR&author=Angulo-Barturen%2CI&author=Binkert%2CC&author=Boss%2CC&author=Brun%2CR)
+
+### 105. Krause A, Dingemanse J, Mathis A, Marquart L, Möhrle JJ, McCarthy JS. Pharmacokinetic/pharmacodynamic modelling of the antimalarial effect of Actelion-451840 in an induced blood-stage malaria study in healthy subjects.
+Br J Clin Pharmacol. 2016;82:412–21.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27062080)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4972157)
+* [Article](https://doi.org/10.1111%2Fbcp.12962)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhtFOhurzE)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pharmacokinetic%2Fpharmacodynamic%20modelling%20of%20the%20antimalarial%20effect%20of%20Actelion-451840%20in%20an%20induced%20blood%20stage%20malaria%20study%20in%20healthy%20subjects&journal=Br%20J%20Clin%20Pharmacol.&volume=82&pages=412-21&publication_year=2016&author=Krause%2CA&author=Dingemanse%2CJ&author=Mathis%2CA&author=Marquart%2CL&author=M%C3%B6hrle%2CJJ&author=McCarthy%2CJS)
+
+### 106. Charman SA, Arbe-Barnes S, Bathurst IC, Brun R, Campbell M, Charman WN, et al. Synthetic ozonide drug candidate OZ439 offers new hope for a single-dose cure of uncomplicated malaria.
+Proc Natl Acad Sci USA. 2011;108:4400–5.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21300861)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC21300861)
+* [Article](https://doi.org/10.1073%2Fpnas.1015762108)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXjvV2jtL4%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synthetic%20ozonide%20drug%20candidate%20OZ439%20offers%20new%20hope%20for%20a%20single-dose%20cure%20of%20uncomplicated%20malaria&journal=Proc%20Natl%20Acad%20Sci%20USA.&volume=108&pages=4400-5&publication_year=2011&author=Charman%2CSA&author=Arbe-Barnes%2CS&author=Bathurst%2CIC&author=Brun%2CR&author=Campbell%2CM&author=Charman%2CWN)
+
+### 107. Vennerstrom JL, Arbe-Barnes S, Brun R, Charman SA, Chiu FCK, Chollet J, et al. Identification of an antimalarial synthetic trioxolane drug development candidate.
+Nature. 2004;430:900–4.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=15318224)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC15318224)
+* [Article](https://doi.org/10.1038%2Fnature02779)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2cXmslCnurY%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Identification%20of%20an%20antimalarial%20synthetic%20trioxolane%20drug%20development%20candidate&journal=Nature.&volume=430&pages=900-4&publication_year=2004&author=Vennerstrom%2CJL&author=Arbe-Barnes%2CS&author=Brun%2CR&author=Charman%2CSA&author=Chiu%2CFCK&author=Chollet%2CJ)
+
+### 108. Dong Y, Wittlin S, Sriraghavan K, Chollet J, Charman SA, Charman WN, et al. The structure-activity relationship of the antimalarial ozonide Arterolane (OZ277).
+J Med Chem. 2010;53:481–91.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19924861)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC19924861)
+* [Article](https://doi.org/10.1021%2Fjm901473s)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1MXhsVeku7rF)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20structure-activity%20relationship%20of%20the%20antimalarial%20ozonide%20Arterolane%20%28OZ277%29&journal=J%20Med%20Chem.&volume=53&pages=481-91&publication_year=2010&author=Dong%2CY&author=Wittlin%2CS&author=Sriraghavan%2CK&author=Chollet%2CJ&author=Charman%2CSA&author=Charman%2CWN)
+
+### 109. Dong Y, Chollet J, Matile H, Charman SA, Chiu FCK, Charman WN, et al. Spiro and dispiro-1,2,4-trioxolanes as antimalarial peroxides: charting a workable structure-activity relationship using simple prototypes.
+J Med Chem. 2005;48:4953–61.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16033274)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC16033274)
+* [Article](https://doi.org/10.1021%2Fjm049040u)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2MXlsV2rur0%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Spiro%20and%20dispiro-1%2C2%2C4-trioxolanes%20as%20antimalarial%20peroxides%3A%20charting%20a%20workable%20structure-activity%20relationship%20using%20simple%20prototypes&journal=J%20Med%20Chem.&volume=48&pages=4953-61&publication_year=2005&author=Dong%2CY&author=Chollet%2CJ&author=Matile%2CH&author=Charman%2CSA&author=Chiu%2CFCK&author=Charman%2CWN)
+
+### 110. Dong Y, Tang Y, Chollet J, Matile H, Wittlin S, Charman SA, et al. Effect of functional group polarity on the antimalarial activity of spiro and dispiro-1,2,4-trioxolanes.
+Bioorg Med Chem. 2006;14:6368–82.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16759871)
+* [Article](https://doi.org/10.1016%2Fj.bmc.2006.05.041)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD28XosVOhsLs%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Effect%20of%20functional%20group%20polarity%20on%20the%20antimalarial%20activity%20of%20spiro%20and%20dispiro-1%2C2%2C4-trioxolanes&journal=Bioorg%20Med%20Chem.&volume=14&pages=6368-82&publication_year=2006&author=Dong%2CY&author=Tang%2CY&author=Chollet%2CJ&author=Matile%2CH&author=Wittlin%2CS&author=Charman%2CSA)
+
 <!--
-### 00.
+
+### 1
 * [PubMed]()
 * [PubMed Central]()
 * [Article]()
