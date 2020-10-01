@@ -748,6 +748,81 @@ Bioorg Med Chem. 2006;14:6368–82.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD28XosVOhsLs%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Effect%20of%20functional%20group%20polarity%20on%20the%20antimalarial%20activity%20of%20spiro%20and%20dispiro-1%2C2%2C4-trioxolanes&journal=Bioorg%20Med%20Chem.&volume=14&pages=6368-82&publication_year=2006&author=Dong%2CY&author=Tang%2CY&author=Chollet%2CJ&author=Matile%2CH&author=Wittlin%2CS&author=Charman%2CSA)
 
+### 111. Kaiser M, Wittlin S, Nehrbass-Stuedli A, Dong Y, Wang X, Hemphill A, et al. Peroxide bond-dependent antiplasmodial specificity of artemisinin and OZ277 (RBx11160).
+Antimicrob Agents Chemother. 2007;51:2991–3.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=17562801)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1932508)
+* [Article](https://doi.org/10.1128%2FAAC.00225-07)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2sXoslOisrg%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Peroxide%20bond-dependent%20antiplasmodial%20specificity%20of%20artemisinin%20and%20OZ277%20%28RBx11160%29&journal=Antimicrob%20Agents%20Chemother.&volume=51&pages=2991-3&publication_year=2007&author=Kaiser%2CM&author=Wittlin%2CS&author=Nehrbass-Stuedli%2CA&author=Dong%2CY&author=Wang%2CX&author=Hemphill%2CA)
+
+### 112. Dong Y, Wang X, Kamaraj S, Bulbule VJ, Chiu FCK, Chollet J, et al. Structure-activity relationship of the antimalarial ozonide Artefenomel (OZ439).
+J Med Chem. 2017;60:2654–68.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28052200)
+* [Article](https://doi.org/10.1021%2Facs.jmedchem.6b01586)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXkslaitQ%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Structure-activity%20relationship%20of%20the%20antimalarial%20ozonide%20Artefenomel%20%28OZ439%29&journal=J%20Med%20Chem.&volume=60&pages=2654-68&publication_year=2017&author=Dong%2CY&author=Wang%2CX&author=Kamaraj%2CS&author=Bulbule%2CVJ&author=Chiu%2CFCK&author=Chollet%2CJ)
+
+### 113. Phyo AP, Jittamala P, Nosten FH, Pukrittayakamee S, Imwong M, White NJ, et al. Antimalarial activity of artefenomel (OZ439), a novel synthetic antimalarial endoperoxide, in patients with _Plasmodium falciparum_ and _Plasmodium vivax_ malaria: an open-label phase 2 trial.
+Lancet Infect Dis. 2016;16:61–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26448141)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4700386)
+* [Article](https://doi.org/10.1016%2FS1473-3099%2815%2900320-5)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhs1Wjs7vP)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antimalarial%20activity%20of%20artefenomel%20%28OZ439%29%2C%20a%20novel%20synthetic%20antimalarial%20endoperoxide%2C%20in%20patients%20with%20Plasmodium%20falciparum%20and%20Plasmodium%20vivax%20malaria%3A%20an%20open-label%20phase%202%20trial&journal=Lancet%20Infect%20Dis.&volume=16&pages=61-9&publication_year=2016&author=Phyo%2CAP&author=Jittamala%2CP&author=Nosten%2CFH&author=Pukrittayakamee%2CS&author=Imwong%2CM&author=White%2CNJ)
+
+### 114. Gautam A, Ahmed T, Sharma P, Varshney B, Kothari M, Saha N, et al. Pharmacokinetics and pharmacodynamics of Arterolane maleate following multiple oral doses in adult patients with _P. falciparum_ malaria.
+J Clin Pharmacol. 2011;51:1519–28.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21148048)
+* [Article](https://doi.org/10.1177%2F0091270010385578)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXhsFSktbvM)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pharmacokinetics%20and%20pharmacodynamics%20of%20Arterolane%20maleate%20following%20multiple%20oral%20doses%20in%20adult%20patients%20with%20P.%20falciparum%20malaria&journal=J%20Clin%20Pharmacol.&volume=51&pages=1519-28&publication_year=2011&author=Gautam%2CA&author=Ahmed%2CT&author=Sharma%2CP&author=Varshney%2CB&author=Kothari%2CM&author=Saha%2CN)
+
+### 115. Valecha N, Krudsood S, Tangpukdee N, Mohanty S, Sharma SK, Tyagi PK, et al. Arterolane maleate plus piperaquine phosphate for treatment of uncomplicated _lasmodium falciparum_ malaria: a comparative, multicenter, randomized clinical trial.
+Clin Infect Dis. 2012;55:663–71.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22586253)
+* [Article](https://doi.org/10.1093%2Fcid%2Fcis475)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38Xht1ajsr%252FJ)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Arterolane%20maleate%20plus%20piperaquine%20phosphate%20for%20treatment%20of%20uncomplicated%20Plasmodium%20falciparum%20malaria%3A%20a%20comparative%2C%20multicenter%2C%20randomized%20clinical%20trial&journal=Clin%20Infect%20Dis.&volume=55&pages=663-71&publication_year=2012&author=Valecha%2CN&author=Krudsood%2CS&author=Tangpukdee%2CN&author=Mohanty%2CS&author=Sharma%2CSK&author=Tyagi%2CPK)
+
+### 116. Jourdan J, Matile H, Reift E, Biehlmaier O, Dong Y, Wang X, et al. Monoclonal antibodies that recognize the alkylation signature of antimalarial ozonides OZ277 (Arterolane) and OZ439 (Artefenomel).
+ACS Infect Dis. 2015;2:54–61.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26819968)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4718528)
+* [Article](https://doi.org/10.1021%2Facsinfecdis.5b00090)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhsFKkt7zO)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Monoclonal%20antibodies%20that%20recognize%20the%20alkylation%20signature%20of%20antimalarial%20ozonides%20OZ277%20%28Arterolane%29%20and%20OZ439%20%28Artefenomel%29&journal=ACS%20Infect%20Dis.&volume=2&pages=54-61&publication_year=2015&author=Jourdan%2CJ&author=Matile%2CH&author=Reift%2CE&author=Biehlmaier%2CO&author=Dong%2CY&author=Wang%2CX)
+
+### 117. Allman EL, Painter HJ, Samra J, Carrasquilla M, Llinás M. Metabolomic profiling of the malaria box reveals antimalarial target pathways.
+Antimicrob Agents Chemother. 2016;60:6635–49.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27572391)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075069)
+* [Article](https://doi.org/10.1128%2FAAC.01224-16)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXitV2gsbY%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Metabolomic%20profiling%20of%20the%20malaria%20box%20reveals%20antimalarial%20target%20pathways&journal=Antimicrob%20Agents%20Chemother.&volume=60&pages=6635-49&publication_year=2016&author=Allman%2CEL&author=Painter%2CHJ&author=Samra%2CJ&author=Carrasquilla%2CM&author=Llin%C3%A1s%2CM)
+
+### 118.
+Moehrle JJ, Duparc S, Siethoff C, van Giersbergen PLM, Craft JC, Arbe-Barnes S, et al. First-in-man safety and pharmacokinetics of synthetic ozonide OZ439 demonstrates an improved exposure profile relative to other peroxide antimalarials.
+Br J Clin Pharmacol. 2013;75:535–48.
+* [Article](https://doi.org/10.1111%2Fj.1365-2125.2012.04368.x)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3sXns1KksA%253D%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=First-in-man%20safety%20and%20pharmacokinetics%20of%20synthetic%20ozonide%20OZ439%20demonstrates%20an%20improved%20exposure%20profile%20relative%20to%20other%20peroxide%20antimalarials&journal=Br%20J%20Clin%20Pharmacol.&volume=75&pages=535-48&publication_year=2013&author=Moehrle%2CJJ&author=Duparc%2CS&author=Siethoff%2CC&author=Giersbergen%2CPLM&author=Craft%2CJC&author=Arbe-Barnes%2CS)
+
+### 119. McCarthy JS, Baker M, O’Rourke P, Marquart L, Griffin P, van Huijsduijnen RH, et al. Efficacy of OZ439 (Artefenomel) against early _Plasmodium falciparum_ blood-stage malaria infection in healthy volunteers.
+J Antimicrob Chemother. 2016;71:2620–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27272721)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4992851)
+* [Article](https://doi.org/10.1093%2Fjac%2Fdkw174)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhslWkurfM)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Efficacy%20of%20OZ439%20%28Artefenomel%29%20against%20early%20Plasmodium%20falciparum%20blood-stage%20malaria%20infection%20in%20healthy%20volunteers&journal=J%20Antimicrob%20Chemother.&volume=71&pages=2620-7&publication_year=2016&author=McCarthy%2CJS&author=Baker%2CM&author=O%E2%80%99Rourke%2CP&author=Marquart%2CL&author=Griffin%2CP&author=Huijsduijnen%2CRH)
+
+### 120. Plouffe D, Brinker A, McNamara C, Henson K, Kato N, Kuhen K, et al. In silico activity profiling reveals the mechanism of action of antimalarials discovered in a high-throughput screen.
+Proc Natl Acad Sci USA. 2008;105:9059–64.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=18579783)
+* [Article](https://doi.org/10.1073%2Fpnas.0802982105)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1cXosVCiurw%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=In%20silico%20activity%20profiling%20reveals%20the%20mechanism%20of%20action%20of%20antimalarials%20discovered%20in%20a%20high-throughput%20screen&journal=Proc%20Natl%20Acad%20Sci%20USA.&volume=105&pages=9059-64&publication_year=2008&author=Plouffe%2CD&author=Brinker%2CA&author=McNamara%2CC&author=Henson%2CK&author=Kato%2CN&author=Kuhen%2CK)
+
 <!--
 
 ### 1
