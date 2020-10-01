@@ -479,7 +479,7 @@ Int J Toxicol. 2004;23:179–89.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2cXkslWqtLg%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pharmacokinetics%20of%20the%20antimalarial%20drug%2C%20AQ-13%2C%20in%20rats%20and%20cynomolgus%20macaques&journal=Int%20J%20Toxicol.&volume=23&pages=179-89&publication_year=2004&author=Ramanathan-Girish%2CS&author=Catz%2CP&author=Creek%2CMR&author=Wu%2CB&author=Thomas%2CD&author=Krogstad%2CDJ)
 
-### 75. Sáenz FE, Mutka T, Udenze K, Oduola AMJ, Kyle DE. Novel 4-aminoquinoline analogs highly active against the blood and sexual stages of Plasmodium in vivo and in vitro.
+### 75. Sáenz FE, Mutka T, Udenze K, Oduola AMJ, Kyle DE. Novel 4-aminoquinoline analogues highly active against the blood and sexual stages of Plasmodium in vivo and in vitro.
 Antimicrob Agents Chemother. 2012;56:4685–92.
 * [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22710117)
 * [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3421852)
@@ -756,7 +756,7 @@ Antimicrob Agents Chemother. 2007;51:2991–3.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2sXoslOisrg%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Peroxide%20bond-dependent%20antiplasmodial%20specificity%20of%20artemisinin%20and%20OZ277%20%28RBx11160%29&journal=Antimicrob%20Agents%20Chemother.&volume=51&pages=2991-3&publication_year=2007&author=Kaiser%2CM&author=Wittlin%2CS&author=Nehrbass-Stuedli%2CA&author=Dong%2CY&author=Wang%2CX&author=Hemphill%2CA)
 
-### 112. Dong Y, Wang X, Kamaraj S, Bulbule VJ, Chiu FCK, Chollet J, et al. Structure-activity relationship of the antimalarial ozonide Artefenomel (OZ439).
+### 112. Dong Y, Wang X, Kamaraj S, Bulbule VJ, Chiu FCK, Chollet J, et al. Structure-activity relationship of the antimalarial ozonide artefenomel (OZ439).
 J Med Chem. 2017;60:2654–68.
 * [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28052200)
 * [Article](https://doi.org/10.1021%2Facs.jmedchem.6b01586)
@@ -823,9 +823,83 @@ Proc Natl Acad Sci USA. 2008;105:9059–64.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD1cXosVCiurw%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=In%20silico%20activity%20profiling%20reveals%20the%20mechanism%20of%20action%20of%20antimalarials%20discovered%20in%20a%20high-throughput%20screen&journal=Proc%20Natl%20Acad%20Sci%20USA.&volume=105&pages=9059-64&publication_year=2008&author=Plouffe%2CD&author=Brinker%2CA&author=McNamara%2CC&author=Henson%2CK&author=Kato%2CN&author=Kuhen%2CK)
 
+### 121. Nagle A, Wu T, Kuhen K, Gagaring K, Borboa R, Francek C, et al. Imidazolopiperazines: lead optimization of the second-generation antimalarial agents.
+J Med Chem. 2012;55:4244–73.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22524250)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350218)
+* [Article](https://doi.org/10.1021%2Fjm300041e)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC38XlvV2kt7k%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Imidazolopiperazines%3A%20lead%20optimization%20of%20the%20second-generation%20antimalarial%20agents&journal=J%20Med%20Chem.&volume=55&pages=4244-73&publication_year=2012&author=Nagle%2CA&author=Wu%2CT&author=Kuhen%2CK&author=Gagaring%2CK&author=Borboa%2CR&author=Francek%2CC)
+
+### 122. Wu T, Nagle A, Kuhen K, Gagaring K, Borboa R, Francek C, et al. Imidazolopiperazines: hit to lead optimization of new antimalarial agents.
+J Med Chem. 2011;54:5116–30.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21644570)
+* [Article](https://doi.org/10.1021%2Fjm2003359)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXnvFags7s%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Imidazolopiperazines%3A%20hit%20to%20lead%20optimization%20of%20new%20antimalarial%20agents&journal=J%20Med%20Chem.&volume=54&pages=5116-30&publication_year=2011&author=Wu%2CT&author=Nagle%2CA&author=Kuhen%2CK&author=Gagaring%2CK&author=Borboa%2CR&author=Francek%2CC)
+
+### 123. Kuhen KL, Chatterjee AK, Rottmann M, Gagaring K, Borboa R, Buenviaje J, et al. KAF156 Is an antimalarial clinical candidate with potential for use in prophylaxis, treatment, and prevention of disease transmission.
+Antimicrob Agents Chemother. 2014;58:5060–7.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24913172)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4135840)
+* [Article](https://doi.org/10.1128%2FAAC.02727-13)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2cXhs1eqs7fK)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=KAF156%20Is%20an%20antimalarial%20clinical%20candidate%20with%20potential%20for%20use%20in%20prophylaxis%2C%20treatment%2C%20and%20prevention%20of%20disease%20transmission&journal=Antimicrob%20Agents%20Chemother.&volume=58&pages=5060-7&publication_year=2014&author=Kuhen%2CKL&author=Chatterjee%2CAK&author=Rottmann%2CM&author=Gagaring%2CK&author=Borboa%2CR&author=Buenviaje%2CJ)
+
+### 124. Rottmann M, McNamara C, Yeung BKS, Lee MCS, Zou B, Russell B, et al. Spiroindolones, a potent compound class for the treatment of malaria.
+Science. 2010;329:1175–80.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20813948)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3050001)
+* [Article](https://doi.org/10.1126%2Fscience.1193225)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXhtV2hsr%252FJ)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Spiroindolones%2C%20a%20potent%20compound%20class%20for%20the%20treatment%20of%20malaria&journal=Science.&volume=329&pages=1175-80&publication_year=2010&author=Rottmann%2CM&author=McNamara%2CC&author=Yeung%2CBKS&author=Lee%2CMCS&author=Zou%2CB&author=Russell%2CB)
+
+### 125. Yeung BKS, Zou B, Rottmann M, Lakshminarayana SB, Ang SH, Leong SY, et al. Spirotetrahydro _β_-carbolines (spiroindolones): a new class of potent and orally efficacious compounds for the treatment of malaria.
+J Med Chem. 2010;53:5155–64.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=20568778)
+* [Article](https://doi.org/10.1021%2Fjm100410f)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3cXnvVKqu78%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Spirotetrahydro%20%24%24%5Cbeta%20%24%24%20%CE%B2%20-carbolines%20%28spiroindolones%29%3A%20a%20new%20class%20of%20potent%20and%20orally%20efficacious%20compounds%20for%20the%20treatment%20of%20malaria&journal=J%20Med%20Chem.&volume=53&pages=5155-64&publication_year=2010&author=Yeung%2CBKS&author=Zou%2CB&author=Rottmann%2CM&author=Lakshminarayana%2CSB&author=Ang%2CSH&author=Leong%2CSY)
+
+### 126. White NJ, Pukrittayakamee S, Phyo AP, Rueangweerayut R, Nosten F, Jittamala P, et al. Spiroindolone KAE609 for falciparum and vivax malaria.
+N Engl J Med. 2014;371:403–10.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25075833)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4143746)
+* [Article](https://doi.org/10.1056%2FNEJMoa1315860)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2cXhs1ers7vF)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Spiroindolone%20KAE609%20for%20falciparum%20and%20vivax%20malaria&journal=N%20Engl%20J%20Med.&volume=371&pages=403-10&publication_year=2014&author=White%2CNJ&author=Pukrittayakamee%2CS&author=Phyo%2CAP&author=Rueangweerayut%2CR&author=Nosten%2CF&author=Jittamala%2CP)
+
+### 127. Coteron JM, Marco M, Esquivias J, Deng X, White KL, White J, et al. Structure-guided lead optimization of triazolopyrimidine-ring substituents identifies potent _Plasmodium falciparum_ dihydroorotate dehydrogenase inhibitors with clinical candidate potential.
+J Med Chem. 2011;54:5540–61.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=21696174)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3156099)
+* [Article](https://doi.org/10.1021%2Fjm200592f)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3MXovVehsbg%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Structure-guided%20lead%20optimization%20of%20triazolopyrimidine-ring%20substituents%20identifies%20potent%20Plasmodium%20falciparum%20dihydroorotate%20dehydrogenase%20inhibitors%20with%20clinical%20candidate%20potential&journal=J%20Med%20Chem.&volume=54&pages=5540-61&publication_year=2011&author=Coteron%2CJM&author=Marco%2CM&author=Esquivias%2CJ&author=Deng%2CX&author=White%2CKL&author=White%2CJ)
+
+### 128. McCarthy JS, Lotharius J, Rückle T, Chalon S, Phillips MA, Elliott S, et al. Safety, tolerability, pharmacokinetics, and activity of the novel long-acting antimalarial DSM265: a two-part first-in-human phase 1a/1b randomised study.
+Lancet Infect Dis. 2017;17:626–35.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=28363636)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5446412)
+* [Article](https://doi.org/10.1016%2FS1473-3099%2817%2930171-8)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXltlWmur8%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Safety%2C%20tolerability%2C%20pharmacokinetics%2C%20and%20activity%20of%20the%20novel%20long-acting%20antimalarial%20DSM265%3A%20a%20two-part%20first-in-human%20phase%201a%2F1b%20randomised%20study&journal=Lancet%20Infect%20Dis.&volume=17&pages=626-35&publication_year=2017&author=McCarthy%2CJS&author=Lotharius%2CJ&author=R%C3%BCckle%2CT&author=Chalon%2CS&author=Phillips%2CMA&author=Elliott%2CS)
+
+### 129. Nigussie D, Beyene T, Shah NA, Belew S. New targets in malaria parasite chemotherapy: a review.
+Malaria Contr Elimination. 2015; S1: S1–007.
+* [Article](https://doi.org/10.4172%2F2470-6965.1000S1-007)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=New%20targets%20in%20malaria%20parasite%20chemotherapy%3A%20a%20review&journal=Malaria%20Contr%20Elimination.&volume=S1&pages=S1-007&publication_year=2015&author=Nigussie%2CD&author=Beyene%2CT&author=Shah%2CNA&author=Belew%2CS)
+
+### 130. Jorgensen R, Merrill AR, Andersen GR. The life and death of translation elongation factor 2.
+Biochem Soc Trans. 2006;34:1–6.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16246167)
+* [Article](https://doi.org/10.1042%2FBST0340001)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2MXhtFCqsLbE)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20life%20and%20death%20of%20translation%20elongation%20factor%202&journal=Biochem%20Soc%20Trans.&volume=34&pages=1-6&publication_year=2006&author=Jorgensen%2CR&author=Merrill%2CAR&author=Andersen%2CGR)
+
 <!--
 
-### 1
+### 13
 * [PubMed]()
 * [PubMed Central]()
 * [Article]()
