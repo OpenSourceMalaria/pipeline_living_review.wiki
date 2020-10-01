@@ -32,7 +32,7 @@
 
 [[Tafenoquine]]
 
-## Future
+## [[Future]]
 
 ### Preclinical
 
