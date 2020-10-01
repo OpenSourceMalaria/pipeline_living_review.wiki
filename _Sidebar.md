@@ -36,9 +36,9 @@
 
 ### [[Preclinical]]
 
-### Translational (human volunteers)
+### [[Translational (human volunteers)]]
 
-### Product development (patient exploratory)
+### [[Product development (patient exploratory)]]
 
 ## Modes of Action
 
