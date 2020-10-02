@@ -897,9 +897,77 @@ Biochem Soc Trans. 2006;34:1–6.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2MXhtFCqsLbE)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20life%20and%20death%20of%20translation%20elongation%20factor%202&journal=Biochem%20Soc%20Trans.&volume=34&pages=1-6&publication_year=2006&author=Jorgensen%2CR&author=Merrill%2CAR&author=Andersen%2CGR)
 
-<!--
+### 131. Spillman NJ, Allen RJW, McNamara CW, Yeung BKS, Winzeler EA, Diagana TT, et al. Na<sup>+</sup> Regulation in the malaria parasite _Plasmodium falciparum_ involves the cation ATPase PfATP4 and is a target of the spiroindolone antimalarials.
+Cell Host Microbe. 2013;13:227–37.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23414762)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3574224)
+* [Article](https://doi.org/10.1016%2Fj.chom.2012.12.006)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3sXisVOhtL4%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Na%20%24%24%5E%2B%24%24%20%2B%20Regulation%20in%20the%20malaria%20parasite%20Plasmodium%20falciparum%20involves%20the%20cation%20ATPase%20PfATP4%20and%20is%20a%20target%20of%20the%20spiroindolone%20antimalarials&journal=Cell%20Host%20Microbe.&volume=13&pages=227-37&publication_year=2013&author=Spillman%2CNJ&author=Allen%2CRJW&author=McNamara%2CCW&author=Yeung%2CBKS&author=Winzeler%2CEA&author=Diagana%2CTT)
 
-### 13
+### 132. Open Source Malaria Series 4 GitHub Repository.
+https://github.com/OpenSourceMalaria/Series4.
+Accessed 17 June 2018.
+
+### 133. Voorhis WCV, Adams JH, Adelfio R, Ahyong V, Akabas MH, Alano P, et al. Open source drug discovery with the malaria box compound collection for neglected diseases and beyond.
+PLoS Pathog. 2016;12:e1005763.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=27467575)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4965013)
+* [Article](https://doi.org/10.1371%2Fjournal.ppat.1005763)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC28XhvVelu7rL)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Open%20source%20drug%20discovery%20with%20the%20malaria%20box%20compound%20collection%20for%20neglected%20diseases%20and%20beyond&journal=PLoS%20Pathog.&volume=12&publication_year=2016&author=Voorhis%2CWCV&author=Adams%2CJH&author=Adelfio%2CR&author=Ahyong%2CV&author=Akabas%2CMH&author=Alano%2CP)
+
+### 134. Dennis ASM, Rosling JEO, Lehane AM, Kirk K. Diverse antimalarials from whole-cell phenotypic screens disrupt malaria parasite ion and volume homeostasis.
+Sci Rep. 2018;8:8795.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=29892073)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5995868)
+* [Article](https://doi.org/10.1038%2Fs41598-018-26819-1)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXhvVGit7zM)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Diverse%20antimalarials%20from%20whole-cell%20phenotypic%20screens%20disrupt%20malaria%20parasite%20ion%20and%20volume%20homeostasis&journal=Sci%20Rep.&volume=8&publication_year=2018&author=Dennis%2CASM&author=Rosling%2CJEO&author=Lehane%2CAM&author=Kirk%2CK)
+
+### 135. Saliba KJ, Kirk K. pH Regulation in the intracellular malaria parasite _Plasmodium falciparum_.
+J Biol Chem. 1999;274:33213–9.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=10559194)
+* [Article](https://doi.org/10.1074%2Fjbc.274.47.33213)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADyaK1MXns1aqtb8%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=pH%20Regulation%20in%20the%20intracellular%20malaria%20parasite%20Plasmodium%20falciparum&journal=J%20Biol%20Chem.&volume=274&pages=33213-9&publication_year=1999&author=Saliba%2CKJ&author=Kirk%2CK)
+
+### 136. Baldwin J, Farajallah AM, Malmquist NA, Rathod PK, Phillips MA. Malarial dihydroorotate dehydrogenase.
+J Biol Chem. 2002;277:41827–34.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=12189151)
+* [Article](https://doi.org/10.1074%2Fjbc.M206854200)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD38XotF2gsLk%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Malarial%20dihydroorotate%20dehydrogenase&journal=J%20Biol%20Chem.&volume=277&pages=41827-34&publication_year=2002&author=Baldwin%2CJ&author=Farajallah%2CAM&author=Malmquist%2CNA&author=Rathod%2CPK&author=Phillips%2CMA)
+
+### 137. Phillips MA, Lotharius J, Marsh K, White J, Dayan A, White KL, et al. A long-duration dihydroorotate dehydrogenase inhibitor (DSM265) for prevention and treatment of malaria.
+Sci Transl Med. 2015;7:296ra111.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=26180101)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4539048)
+* [Article](https://doi.org/10.1126%2Fscitranslmed.aaa6645)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2MXhs1Olsr%252FJ)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20long-duration%20dihydroorotate%20dehydrogenase%20inhibitor%20%28DSM265%29%20for%20prevention%20and%20treatment%20of%20malaria&journal=Sci%20Transl%20Med&volume=7&publication_year=2015&author=Phillips%2CMA&author=Lotharius%2CJ&author=Marsh%2CK&author=White%2CJ&author=Dayan%2CA&author=White%2CKL)
+
+### 138. Yuthavong Y, Yubaniyama J, Chitnumsub P, Vanichtanankul J, Chusacultanachai S, Tarnchompoo B, et al. Malarial (_Plasmodium falciparum_) dihydrofolate reductase-thymidylate synthase: structural basis for antifolate resistance and development of effective inhibitors.
+Parasitology. 2005;130:249–59.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=15796007)
+* [Article](https://doi.org/10.1017%2FS003118200400664X)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BD2MXhsFSnur0%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Malarial%20%28Plasmodium%20falciparum%29%20dihydrofolate%20reductase-thymidylate%20synthase%3A%20structural%20basis%20for%20antifolate%20resistance%20and%20development%20of%20effective%20inhibitors&journal=Parasitology.&volume=130&pages=249-59&publication_year=2005&author=Yuthavong%2CY&author=Yubaniyama%2CJ&author=Chitnumsub%2CP&author=Vanichtanankul%2CJ&author=Chusacultanachai%2CS&author=Tarnchompoo%2CB)
+
+### 139. Luth MR, Gupta P, Ottilie S, Winzeler EA. Using in vitro evolution and whole genome analysis to discover next generation targets for antimalarial drug discovery.
+ACS Infect Dis. 2018;4:301–14.
+* [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=29451780)
+* [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848146)
+* [Article](https://doi.org/10.1021%2Facsinfecdis.7b00276)
+* [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC1cXivVahu70%253D)
+* [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Using%20in%20vitro%20evolution%20and%20whole%20genome%20analysis%20to%20discover%20next%20generation%20targets%20for%20antimalarial%20drug%20discovery&journal=ACS%20Infect%20Dis.&volume=4&pages=301-14&publication_year=2018&author=Luth%2CMR&author=Gupta%2CP&author=Ottilie%2CS&author=Winzeler%2CEA)
+
+### 140. IUPHAR/MMV Guide to Malaria Pharmacology Project.
+http://www.guidetomalariapharmacology.org/.
+Accessed 14 Jan 2019.
+
+<!--
+### 000.
 * [PubMed]()
 * [PubMed Central]()
 * [Article]()
