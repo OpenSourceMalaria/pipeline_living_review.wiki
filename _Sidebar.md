@@ -52,7 +52,7 @@
 
 ### Author information 
 
-### Additional Files
+### [[Additional Files]]
 
 ### Rights and permissions
 
