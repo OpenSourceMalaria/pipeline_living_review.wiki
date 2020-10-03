@@ -2,7 +2,15 @@ Upon the completion of preclinical trials, the drug will have either passed or f
 
 P218 (Fig. 18), discovered by BIOTEC Thailand in 2012, is an antifolate anti-malarial drug bearing resemblance to the 2,4-diaminopyrimidine core structure of PYR, and is highly selective for the P. falciparum dihydrofolate reductase (PfDHFR) [[98](https://github.com/OpenSourceMalaria/pipeline_living_review/wiki/References#98-yuthavong-y-tarnchompoo-b-vilaivan-t-chitnumsub-p-kamchonwongpaisan-s-charman-sa-et-al-malarial-dihydrofolate-reductase-as-a-paradigm-for-drug-development-against-a-resistance-compromised-target)].
 
+<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure18.png?raw=true" ></a>
+
+Key biological and physical properties of **P218**.
+
 Unlike the typical high-throughput screening that is used for the identification of hit compounds in medicinal chemistry, P218 was identified through careful examination of the cocrystal structures of known PfDHFR inhibitors and their substrates. The initial observation that 2,4-diaminopyrimidines acted as antagonists to folic acid led to the discovery and development of methotrexate (MTX) as an antitumor drug (Fig. 19). By examining the binding interactions with DHFR, the structure of P65 was identified. A total of over 200 compounds (not described in the original report) were designed and synthesized after further examination of potential interactions with amino acid residues, with the optimized structure of P218 being identified as the best compound.
+
+<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure19.png?raw=true" ></a>
+
+Key compounds in the discovery of **P218**. The key 2,4-diaminopyrimidine core highlighted in red can be found in a number of DHFR inhibitors.
 
 The 2,4-diaminopyrimidine scaffold of P218 has been found to bind deep in the active site of PfDHFR in both wild-type and mutant strains. This, along with the hydrogen bonding interaction of the carboxylate group with an Arg residue at the opposite end of the active site results in tighter binding and a longer residence time when compared to PYR. Since P218 is contained almost entirely within the dihydrofolate binding site, the strength of the binding should be strong enough to overcome any amino acid mutations, thus minimising the chance of drug-resistant mutations to arise. The novel two-step mechanism of action for binding to PfDHFR (vide infra) allows P218 to overcome resistance that has emerged from the use of pyrimethamine. P218 has also shown high selectivity to the binding of malarial over human DHFR, which translates into reduced toxicity.
 
@@ -11,6 +19,10 @@ In vivo studies have shown P218 to be highly efficacious against P. falciparum a
 Along with its high potency and good safety profile, P218 has the potential to be a replacement for PYR combination with CG in areas where PfDHFR resistance has emerged. P218 has currently completed Phase I trials (NCT02885506).
 
 Discovered by a partnership between St Jude Children’s Research Hospital and Rutgers University in 2010, (+)-SJ733 (Fig. 20) is a novel tetrahydroisoquinolone carboxanilide that possesses excellent anti-malarial activity in vivo [[99](https://github.com/OpenSourceMalaria/pipeline_living_review/wiki/References#99-guiguemde-wa-shelat-aa-bouck-d-duffy-s-crowther-gj-davis-ph-et-al-chemical-genetics-of-plasmodium-falciparum)].
+
+<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure20.png?raw=true" ></a>
+
+Key biological and physical properties of **(+)-SJ733**. Sexual stage potency and logD kindly provided by K. Guy, personal communication, 2018
 
 High-throughput phenotypic screening of > 300,000 compounds against the 3D7 strain of P. falciparum discovered a number of bioactive scaffold types, in which the hit compound (S′1, Fig. 21), belonging to the tetrahydroisoquinolone carboxanilide class, was found to have potent in vitro activity (EC50 = 53 nM). Metabolic studies using mouse liver microsomes identified the susceptibility of the methoxy group to demethylation. In order to overcome this issue, the aniline substituents were replaced with fluoro and cyano groups (S′2), which had an added effect of improving the potency more than twofold. The thiophene group was suspected to be a metabolic hot spot, which was addressed by its replacement with a pyridyl group (S′3) resulting also in improved solubility, while maintaining potency. The final metabolically labile group (isobutyl) was replaced with a trifluoromethyl moiety, further improving solubility and maintaining potency to give the lead compound (+)-SJ733. The (+)-(3S,4S) isomer was found to be significantly more potent (EC50 = 36 nM) than its (–)-(3R,4R) enantiomer (EC50 = 587 nM) [100].
 
