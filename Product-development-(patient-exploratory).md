@@ -54,7 +54,7 @@ Key biological and physical properties of **DSM265**.
 
 Identified in a high-throughput screen of P. falciparum dihydroorotate dehydrogenase (PfDHODH)-based enzyme activity, the selective inhibitor D′1 (Fig. 31) was found. The compound showed high potency but was rapidly metabolized and was inactive in vivo. Substitution of the naphthyl ring with a trifluoromethylphenyl group led to a metabolically stable analogue (D′2). Examination of the bound crystal structures of D′1 and D′2 with PfDHODH identified key residue interactions which eventually led to the installation of a difluoroethyl group (D′3) which significantly improved the potency and solubility. Final modification of the trifluoromethyl group with a pentafluorosulfur group led to the optimized compound DSM265.
 
-<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure31.jpg?raw=true ></a>
+<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure31.jpg?raw=true" ></a>
 
 Key stages in the hit to lead pathway of **DSM265**. Replacement of the second phenyl ring in the naphthyl group with a trifluoromethyl group improved solubility. Addition of a 1,1-difluoroethyl group significantly increased the potency and final replacement of the trifluoromethyl group in **D′2** with a pentafluorosulfur moiety led to the optimized compound **DSM265**.
 
