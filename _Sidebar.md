@@ -14,7 +14,6 @@
 [[Halofantrine]]
 
 ## [[Present]]
-[[Overview]]
 
 [[Artemisinin and its derivatives]]
 
