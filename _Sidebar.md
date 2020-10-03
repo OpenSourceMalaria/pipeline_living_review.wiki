@@ -13,7 +13,7 @@
 
 [[Halofantrine]]
 
-## Present
+## [[Present]]
 [[Overview]]
 
 [[Artemisinin and its derivatives]]
