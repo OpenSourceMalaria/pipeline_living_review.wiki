@@ -2,3 +2,5 @@ Since the isolation in 1820 of quinine, the first chemically purified effective 
 
 <img src="https://https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure1.jpg?raw=true" align="centre" height="190" ></a>
 
+<img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure1.jpg?raw=true" align="centre" height="190" ></a>
+
