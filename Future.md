@@ -8,6 +8,8 @@ Besides the traditional drug discovery and development methods for the identific
 
 <img src="https://github.com/OpenSourceMalaria/pipeline_living_review/blob/master/Original%20Review%20Files/Figures%20(jpeg:png)/Figure4.jpg?raw=true" ></a>
 
+New anti-malarial compounds in development as a result of drug repurposing. Original indications for the drugs are shown in parentheses. Many of these repurposed drugs are already in Phase II trials as new potential anti-malarials.
+
 Methylene blue, a drug for the treatment of methaemoglobinemia. Last completed Phase II trials in 2017 (NCT02851108) as a combination with primaquine. Fosmidomycin, an antibiotic. Most recently in Phase II trials in 2015 (NCT02198807) as a combination with piperaquine. Rosiglitazone, an antidiabetic drug. Currently in clinical trials as an adjunctive therapy for severe malaria (NCT02694874). Imatinib, a cancer therapy drug. Currently in Phase II trials (NCT03697668) as a triple combination with dihydroartemisinin-piperaquine. Sevuparin, a drug for the treatment of sickle cell disease. Last in Phase I/II trials in 2014 (NCT01442168) as a combination with atovaquone-proguanil.
 
 The following seven compounds were discovered and developed with the hope of progressing into clinical trials as potential new anti-malarial candidates (Fig. 5). However, over the past two years, progress in the development of these compounds has slowed, making the fate of these drug candidates less clear.
