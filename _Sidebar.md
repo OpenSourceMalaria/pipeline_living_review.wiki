@@ -2,7 +2,7 @@
 
 ## [[Background]]
 
-## Past
+## [[Past]]
 [[Quinine]]
 
 [[Mepacrine]]
