@@ -40,7 +40,7 @@
 
 ### [[Product development (patient exploratory)]]
 
-## Modes of Action
+## [[Modes of Action]]
 
 ## Conclusions
 
