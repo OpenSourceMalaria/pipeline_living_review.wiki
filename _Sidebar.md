@@ -44,18 +44,18 @@
 
 ## [[Conclusions]]
 
-### Abbreviations
+### [[Abbreviations]]
 
 ### [[References]]
 
-### Author Contributions
+### [[Author Contributions]]
 
-### Author information 
+### [[Author information]]
 
 ### [[Additional Files]]
 
-### Rights and permissions
+### [[Rights and permissions]]
 
-### Acknowledgements
+### [[Acknowledgements]]
 
-### Competing Interests
+### [[Competing Interests]]
