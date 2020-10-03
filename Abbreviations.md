@@ -1,6 +1,6 @@
-### ACT: artemisinin-based combination therapy
+ACT: artemisinin-based combination therapy
 
-### CG: cycloguanil
+CG: cycloguanil
 
 CL<sub>int</sub> : intrinsic clearance
 
