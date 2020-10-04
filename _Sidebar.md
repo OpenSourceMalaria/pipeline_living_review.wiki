@@ -54,7 +54,3 @@
 ### [[Additional Files]]
 
 ### [[Rights and permissions]]
-
-### [[Acknowledgements]]
-
-### [[Competing Interests]]
