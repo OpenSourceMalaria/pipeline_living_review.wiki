@@ -1,6 +1,6 @@
-## [[Abstract]]
+### [[Abstract]]
 
-## [[Background]]
+### [[Background]]
 
 ## [[Past]]
 [[Quinine]]
@@ -39,9 +39,9 @@
 
 [[Product development (patient exploratory)]]
 
-## [[Modes of Action]]
+### [[Modes of Action]]
 
-## [[Conclusions]]
+### [[Conclusions]]
 
 ### [[Abbreviations]]
 
