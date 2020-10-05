@@ -1,43 +1,31 @@
-### [[Abstract]]
+## [[Abstract]]
 
-### [[Background]]
+## [[Background]]
 
 ## [[Past]]
-[[Quinine]]
 
-[[Mepacrine]]
-
-[[Chloroquine]]
-
-[[Mefloquine]]
-
-[[Halofantrine]]
+#### [[Quinine]]
+#### [[Mepacrine]]
+#### [[Chloroquine]]
+#### [[Mefloquine]]
+#### [[Halofantrine]]
 
 ## [[Present]]
 
-[[Artemisinin and its derivatives]]
-
-[[Amodiaquine]]
-
-[[Piperaquine]]
-
-[[Lumefantrine]]
-
-[[Proguanil and atovaquone]]
-
-[[Pyrimethamine and sulfadoxine]]
-
-[[Pyronaridine]]
-
-[[Tafenoquine]]
+#### [[Artemisinin and its derivatives]]
+#### [[Amodiaquine]]
+#### [[Piperaquine]]
+#### [[Lumefantrine]]
+#### [[Proguanil and atovaquone]]
+#### [[Pyrimethamine and sulfadoxine]]
+#### [[Pyronaridine]]
+#### [[Tafenoquine]]
 
 ## [[Future]]
 
-[[Preclinical]]
-
-[[Translational (human volunteers)]]
-
-[[Product development (patient exploratory)]]
+#### [[Preclinical]]
+#### [[Translational (human volunteers)]]
+#### [[Product development (patient exploratory)]]
 
 ### [[Modes of Action]]
 
@@ -47,10 +35,12 @@
 
 ### [[References]]
 
-### [[Author Contributions]]
+### [[Author's Contributions]]
 
 ### [[Author information]]
 
 ### [[Additional Files]]
 
 ### [[Rights and permissions]]
+
+### [[About this article]]
