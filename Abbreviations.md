@@ -1,131 +1,89 @@
-ACT: artemisinin-based combination therapy
+**ACT**: artemisinin-based combination therapy
 
-CG: cycloguanil
+**CG**: cycloguanil
 
-CL<sub>int</sub> : intrinsic clearance
+**CL<sub>int</sub>**: intrinsic clearance
 
-CQ:
-chloroquine
+**CQ**: chloroquine
 
-DDU:
-Drug Discovery Unit
+**DDU**: Drug Discovery Unit
 
-EC50 :
-half maximal effective concentration
+**EC<sub>50</sub>** : half maximal effective concentration
 
-ED90 :
-90% effective dose
+**ED<sub>90</sub>** : 90% effective dose
 
-GSK:
-GlaxoSmithKline
+**GSK**: GlaxoSmithKline
 
-hERG:
-human ether-à-go-go-related gene
+**hERG**: human ether-à-go-go-related gene
 
-HLM:
-human liver microsome
+**HLM**: human liver microsome
 
-IC50 :
-half maximal inhibitory concentration
+**IC<sub>50</sub>**: half maximal inhibitory concentration
 
-i.p.:
-intraperitoneally
+**i.p.**: intraperitoneally
 
-IVIEWGA:
-in vitro evolution and whole-genome analysis
+**IVIEWGA**: in vitro evolution and whole-genome analysis
 
-IVIVC:
-in vitro-in vivo correlation
+**IVIVC**: in vitro-in vivo correlation
 
-MLEM:
-Model List of Essential Medicines
+**MLEM**: Model List of Essential Medicines
 
-MLM:
-mouse liver microsome
+**MLM**: mouse liver microsome
 
-MMV:
-Medicines for Malaria Venture
+**MMV**: Medicines for Malaria Venture
 
-MoA:
-mode/mechanism of action
+**MoA**: mode/mechanism of action
 
-mRNA:
-messenger ribonucleic acid
+**mRNA**: messenger ribonucleic acid
 
-MTX:
-methotrexate
+**MTX**: methotrexate
 
-OSM:
-Open Source Malaria
+**OSM**: Open Source Malaria
 
-P. :
-Plasmodium
+**_P._**: _Plasmodium_
 
-p.o. :
-(per os) orally
+**_p.o._**: (per os) orally
 
-Pb :
-Plasmodium berghei
+**_Pb_**: _Plasmodium berghei_
 
-Pc :
-Plasmodium cynomolgi
+**_Pc_**: _Plasmodium cynomolgi_
 
-Pf :
-Plasmodium falciparum
+**_Pf_**: _Plasmodium falciparum_
 
-Pf ATP4:
-Plasmodium falciparum ATPase transporter
+**_Pf_ ATP4**: _Plasmodium falciparum_ ATPase transporter
 
-Pf CARL:
-Plasmodium falciparum cyclic amine resistance locus
+**_Pf_ CARL**: _Plasmodium falciparum_ cyclic amine resistance locus
 
-Pf CPSF3:
-Plasmodium falciparum cleavage and polyadenylation specificity factor
+**_Pf_ CPSF3**: _Plasmodium falciparum_ cleavage and polyadenylation specificity factor
 
-Pf DHFR:
-Plasmodium falciparum dihydrofolate reductase
+**_Pf_ DHFR**: _Plasmodium falciparum_ dihydrofolate reductase
 
-Pf DHODH:
-Plasmodium falciparum dihydroorotate dehydrogenase
+**_Pf_ DHODH**: _Plasmodium falciparum_ dihydroorotate dehydrogenase
 
-Pf eEF2:
-Plasmodium falciparum translational elongation factor 2
+**_Pf_ eEF2**: _Plasmodium falciparum_ translational elongation factor 2
 
-Pf PI3K:
-Plasmodium falciparum phosphatidylinositol-3-kinase
+**_Pf_ PI3K**: _Plasmodium falciparum_ phosphatidylinositol-3-kinase
 
-Pf PI4K:
-Plasmodium falciparum phosphatidylinositol-4-OH kinase
+**_Pf_ PI4K**: _Plasmodium falciparum_ phosphatidylinositol-4-OH kinase
 
-Py :
-Plasmodium yoelli
+**_Py_** : _Plasmodium yoelli_
 
-PYR:
-pyrimethamine
+**PYR**: pyrimethamine
 
-q.d. :
-(quaque die) one a day
+**_q.d._**: (_quaque die_) one a day
 
-RCQ(s):
-reversed chloroquine(s)
+**RCQ(s)**: reversed chloroquine(s)
 
-SAR:
-structure activity relationship
+**SAR**: structure-activity relationship
 
-SCID:
-severe combined immunodeficiency
+**SCID**: severe combined immunodeficiency
 
-STPHI:
-Swiss Tropical and Public Health Institute
+**STPHI**: Swiss Tropical and Public Health Institute
 
-TAP:
-triaminopyrimidine
+**TAP**: triaminopyrimidine
 
-TQ:
-tafenoquine
+**TQ**: tafenoquine
 
-tRNA:
-transfer ribonucleic acid
+**tRNA**: transfer ribonucleic acid
 
-WHO:
-World Health Organization
+**WHO**: World Health Organization
