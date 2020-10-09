@@ -801,8 +801,7 @@ Antimicrob Agents Chemother. 2016;60:6635–49.
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC2sXitV2gsbY%253D)
 * [Google Scholar](http://scholar.google.com/scholar_lookup?&title=Metabolomic%20profiling%20of%20the%20malaria%20box%20reveals%20antimalarial%20target%20pathways&journal=Antimicrob%20Agents%20Chemother.&volume=60&pages=6635-49&publication_year=2016&author=Allman%2CEL&author=Painter%2CHJ&author=Samra%2CJ&author=Carrasquilla%2CM&author=Llin%C3%A1s%2CM)
 
-### 118.
-Moehrle JJ, Duparc S, Siethoff C, van Giersbergen PLM, Craft JC, Arbe-Barnes S, et al. First-in-man safety and pharmacokinetics of synthetic ozonide OZ439 demonstrates an improved exposure profile relative to other peroxide antimalarials.
+### 118. Moehrle JJ, Duparc S, Siethoff C, van Giersbergen PLM, Craft JC, Arbe-Barnes S, et al. First-in-man safety and pharmacokinetics of synthetic ozonide OZ439 demonstrates an improved exposure profile relative to other peroxide antimalarials.
 Br J Clin Pharmacol. 2013;75:535–48.
 * [Article](https://doi.org/10.1111%2Fj.1365-2125.2012.04368.x)
 * [CAS](https://malariajournal.biomedcentral.com/articles/cas-redirect/1%3ACAS%3A528%3ADC%252BC3sXns1KksA%253D%253D)
